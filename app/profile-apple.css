@@ -5,7 +5,7 @@
 
 .atlas-directory .profile{
   --p-bg:#0e1014; --p-card:#15181e; --p-card-2:#1b1f27; --p-ink:#f2f4f7;
-  --p-body:#b7bec9; --p-muted:#8b93a1; --p-blue:#0a84ff; --p-green:#34c759;
+  --p-body:#b7bec9; --p-muted:#8b93a1; --p-blue:#0a84ff; --p-green:#30d158;
   background:var(--p-bg)!important; border:0!important; border-radius:22px!important;
   padding:32px 34px 34px!important; max-width:900px!important;
   box-shadow:0 30px 90px rgba(0,0,0,.55)!important;
@@ -17,7 +17,7 @@
 .atlas-directory .profile::-webkit-scrollbar-track{background:transparent}
 .atlas-directory .profile[data-theme=light]{
   --p-bg:#fff; --p-card:#f5f6f8; --p-card-2:#eceef2; --p-ink:#0f1319;
-  --p-body:#3f4653; --p-muted:#6b7280;
+  --p-body:#3f4653; --p-muted:#6b7280; --p-green:#34c759;
   box-shadow:0 1px 2px rgba(16,24,40,.06),0 10px 30px rgba(16,24,40,.10)!important;
 }
 
