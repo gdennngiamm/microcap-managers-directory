@@ -1,0 +1,142 @@
+/* Manager profile panel: the same design language as the GeoMVP bar and chips.
+   Geist throughout, one saturated blue for the single action, green reserved for
+   positive numbers, separation by fill instead of borders, a 1px soft shadow in
+   the light theme instead of grey outlines. */
+
+.atlas-directory .profile{
+  --p-bg:#0e1014; --p-card:#15181e; --p-card-2:#1b1f27; --p-ink:#f2f4f7;
+  --p-body:#b7bec9; --p-muted:#8b93a1; --p-blue:#0a84ff; --p-green:#34c759;
+  background:var(--p-bg)!important; border:0!important; border-radius:22px!important;
+  padding:32px 34px 34px!important; max-width:900px!important;
+  box-shadow:0 30px 90px rgba(0,0,0,.55)!important;
+  font-family:Geist,Arial,sans-serif;
+  scrollbar-width:thin;scrollbar-color:var(--p-card-2) transparent;
+}
+.atlas-directory .profile::-webkit-scrollbar{width:10px}
+.atlas-directory .profile::-webkit-scrollbar-thumb{background:var(--p-card-2);border-radius:999px;border:3px solid transparent;background-clip:content-box}
+.atlas-directory .profile::-webkit-scrollbar-track{background:transparent}
+.atlas-directory .profile[data-theme=light]{
+  --p-bg:#fff; --p-card:#f5f6f8; --p-card-2:#eceef2; --p-ink:#0f1319;
+  --p-body:#3f4653; --p-muted:#6b7280;
+  box-shadow:0 1px 2px rgba(16,24,40,.06),0 10px 30px rgba(16,24,40,.10)!important;
+}
+
+/* identity block */
+.atlas-directory .profile .profile-top{align-items:flex-start;gap:20px}
+.atlas-directory .profile .portrait.large{width:66px;height:66px;border-radius:18px;border:0}
+.atlas-directory .profile .badge{
+  background:var(--p-card-2)!important;color:var(--p-body)!important;border:0!important;
+  border-radius:999px!important;padding:5px 10px!important;font-size:11px!important;
+  font-weight:500;letter-spacing:.01em;line-height:1.2;display:inline-block;
+}
+.atlas-directory .profile h2{
+  font-size:26px;font-weight:600;letter-spacing:-.025em;line-height:1.15;
+  color:var(--p-ink);margin:10px 0 6px;
+}
+.atlas-directory .profile .profile-top p{font-size:13px;color:var(--p-muted);margin:0 0 14px}
+.atlas-directory .profile .links{gap:8px;margin-top:0;flex-wrap:wrap}
+.atlas-directory .profile .links a{
+  background:var(--p-card);color:var(--p-body);border:0;border-radius:999px;
+  padding:6px 12px;font-size:12px;font-weight:500;line-height:1.3;text-decoration:none;
+  transition:background .15s ease,color .15s ease;
+}
+.atlas-directory .profile .links a:hover{background:var(--p-card-2);color:var(--p-ink);text-decoration:none}
+
+/* cards */
+.atlas-directory .profile .profile-grid{grid-template-columns:1.15fr 1fr;gap:12px;margin-top:22px}
+.atlas-directory .profile section{
+  background:var(--p-card);border:0;border-radius:16px;padding:18px 20px;margin-top:12px;
+}
+.atlas-directory .profile .profile-grid section{margin-top:0}
+.atlas-directory .profile .source-box{border-top:0;margin-top:12px}
+
+/* type */
+.atlas-directory .profile h3{
+  font-size:10.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;
+  color:var(--p-muted);margin:0 0 10px;line-height:1.3;
+}
+.atlas-directory .profile p{font-size:13.5px;line-height:1.65;color:var(--p-body);margin:0 0 8px}
+.atlas-directory .profile p:last-child{margin-bottom:0}
+.atlas-directory .profile .muted,.atlas-directory .profile p.muted{font-size:12px;line-height:1.6;color:var(--p-muted)}
+.atlas-directory .profile a{color:var(--p-body);text-decoration:none}
+.atlas-directory .profile a:hover{color:var(--p-ink);text-decoration:underline;text-underline-offset:2px}
+body .modal-shade .profile a{color:var(--p-body)}
+
+/* numbers */
+.atlas-directory .profile .big-return{
+  display:block;font-size:34px;font-weight:600;letter-spacing:-.02em;line-height:1.1;
+  font-variant-numeric:tabular-nums;color:var(--p-ink);margin:2px 0 8px;
+}
+.atlas-directory .profile [data-sign=up]{color:var(--p-green)!important}
+.atlas-directory .profile [data-missing]{color:var(--p-muted)!important;font-weight:500!important}
+.atlas-directory .profile .metrics{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;
+  border:0;margin:12px 0 0;padding:0;
+}
+.atlas-directory .profile .metrics div{background:var(--p-card);border-radius:14px;padding:14px 16px}
+.atlas-directory .profile .metrics span{
+  display:block;font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--p-muted);margin:0 0 6px;
+}
+.atlas-directory .profile .metrics b{
+  display:block;font-size:14.5px;font-weight:600;line-height:1.45;
+  font-variant-numeric:tabular-nums;color:var(--p-ink);
+}
+
+/* stock picker and the TradingView card */
+.atlas-directory .profile .market-choice{
+  display:flex;align-items:center;gap:12px;margin-top:14px;font-size:12px;color:var(--p-muted);
+}
+.atlas-directory .profile .market-choice select{
+  appearance:none;-webkit-appearance:none;border:0!important;border-radius:12px!important;
+  background-color:var(--p-card-2)!important;color:var(--p-ink)!important;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' fill='none'%3E%3Cpath d='M2.5 4.5 6 8l3.5-3.5' stroke='%238b93a1' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")!important;
+  background-repeat:no-repeat!important;background-position:right 14px center!important;
+  padding:11px 36px 11px 14px!important;font-size:13px!important;font-weight:500;line-height:1.3;
+  min-width:260px;cursor:pointer;
+}
+.atlas-directory .profile .market-choice select:focus-visible{outline:2px solid var(--p-blue);outline-offset:2px}
+.atlas-directory .profile .market-consent{
+  border:0!important;background:var(--p-card)!important;border-radius:16px!important;
+  margin-top:12px;padding:18px 20px!important;font-size:12.5px!important;line-height:1.6!important;
+  color:var(--p-body)!important;
+}
+.atlas-directory .profile .market-consent p{margin:0 0 14px;font-size:12.5px;color:var(--p-body)}
+.atlas-directory .profile .market-consent p:last-child{margin-bottom:0}
+.atlas-directory .profile button.primary{
+  background:var(--p-blue)!important;color:#fff!important;border:0!important;border-radius:999px!important;
+  padding:10px 18px!important;font-size:13px!important;font-weight:600;line-height:1.3;cursor:pointer;
+  transition:filter .15s ease;
+}
+.atlas-directory .profile button.primary:hover{filter:brightness(1.08)}
+.atlas-directory .profile button.primary:focus-visible{outline:2px solid var(--p-blue);outline-offset:2px}
+
+/* close */
+.atlas-directory .profile .close{
+  top:18px;right:18px;width:34px;height:34px;padding:0;border:0;border-radius:999px;
+  background:var(--p-card);color:var(--p-body);font-size:16px;line-height:1;
+  display:grid;place-items:center;transition:background .15s ease,color .15s ease;
+}
+.atlas-directory .profile .close:hover{background:var(--p-card-2);color:var(--p-ink)}
+.atlas-directory .profile .close:focus{outline:none}
+/* the dialog opens with focus on the close button: a ring there would read as a border
+   every time a profile opens, so the close button shows focus as a fill change instead */
+.atlas-directory .profile .close:focus-visible{outline:none;background:var(--p-card-2);color:var(--p-ink)}
+
+/* focus is visible for the keyboard and absent for the mouse */
+.atlas-directory .profile :is(a,button,select,summary):focus{outline:none}
+.atlas-directory .profile :is(a,button,select,summary):focus-visible{outline:2px solid var(--p-blue);outline-offset:2px}
+
+@media (max-width:700px){
+  .atlas-directory .profile{padding:22px 18px 24px!important;border-radius:18px!important}
+  .atlas-directory .profile .profile-top{gap:14px}
+  .atlas-directory .profile .portrait.large{width:52px;height:52px;border-radius:14px}
+  .atlas-directory .profile h2{font-size:21px;margin-top:8px;padding-right:34px}
+  .atlas-directory .profile .profile-grid{grid-template-columns:1fr;gap:12px;margin-top:16px}
+  .atlas-directory .profile .metrics{grid-template-columns:1fr 1fr;gap:10px}
+  .atlas-directory .profile .metrics div:last-child{grid-column:1/-1}
+  .atlas-directory .profile .big-return{font-size:28px}
+  .atlas-directory .profile .market-choice{flex-direction:column;align-items:stretch;gap:8px}
+  .atlas-directory .profile .market-choice select{width:100%;min-width:0}
+  .atlas-directory .profile section{padding:16px}
+}
