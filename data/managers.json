@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:10:00.000Z",
+  "updatedAt": "2026-12-22T20:10:00.000Z",
   "sourceTitle": "Microcap Fund Managers",
   "managers": [
     {
@@ -3390,6 +3390,95 @@
       "xUrl": null,
       "linkedinUrl": null,
       "securities": [],
+      "photoSource": null
+    },
+    {
+      "id": "hodges-capital-management",
+      "name": "Hodges Capital Management (Hodges Micro Cap Strategy)",
+      "strategy": "Long-only US micro-cap strategy, 25-50 holdings, flexible value and growth, benchmarked to the Dow Jones Select Micro-Cap Index; average market cap $1.17B (Q3 2026 factsheet)",
+      "latestReturn": "-6.79%",
+      "period": "Q3 2026 (3-mo)",
+      "ytd": "21.10%",
+      "oneYear": "20.77% net (1-yr to 30 Sep 2026)",
+      "sinceInception": "10.29% net annualized since 4 Apr 2016 inception (to 30 Sep 2026)",
+      "benchmark": "Dow Jones Select Micro-Cap Index -5.36% Q3 / +11.63% YTD / +18.31% 1-yr / +19.46% 3-yr (to 30 Sep 2026)",
+      "returnBasis": "Net of fees (strategy factsheet, Q3 2026)",
+      "returnSource": "https://www.hodgescapital.com/hubfs/Strategies/Fact_Sheets/Micro_Cap.pdf",
+      "lettersUrl": null,
+      "sourceQuality": "PRIMARY",
+      "website": "https://www.hodgescapital.com/micro-cap",
+      "positions": "Top 10 holdings at 30 Sep 2026: Monarch Cement 5.86%, Metallus 5.85%, Vox Royalty 4.67%, Ampco-Pittsburgh 4.24%, Haverty Furniture 4.17%, Myers Industries 4.05%, International General Insurance 3.98%, Foster L B 3.70%, FrontView REIT 3.42%, Core Molding Technologies 3.12% - not a complete or current portfolio",
+      "capScope": "Microcap",
+      "sourceRow": 117,
+      "photo": null,
+      "logoUrl": null,
+      "imageSource": null,
+      "imageStatus": "photo pending",
+      "person": "Eric J. Marshall, CFA · Portfolio Manager",
+      "xUrl": null,
+      "linkedinUrl": null,
+      "securities": [
+        {
+          "name": "Monarch Cement Co",
+          "symbol": "OTC:MCEM",
+          "sourceUrl": "https://www.tradingview.com/symbols/OTC-MCEM/",
+          "holdingSource": "https://www.hodgescapital.com/hubfs/Strategies/Fact_Sheets/Micro_Cap.pdf"
+        },
+        {
+          "name": "Metallus Inc",
+          "symbol": "NYSE:MTUS",
+          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-MTUS/",
+          "holdingSource": "https://www.hodgescapital.com/hubfs/Strategies/Fact_Sheets/Micro_Cap.pdf"
+        },
+        {
+          "name": "Vox Royalty Corp",
+          "symbol": "NASDAQ:VOXR",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-VOXR/",
+          "holdingSource": "https://www.hodgescapital.com/hubfs/Strategies/Fact_Sheets/Micro_Cap.pdf"
+        },
+        {
+          "name": "Ampco-Pittsburgh Corp",
+          "symbol": "NYSE:AP",
+          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-AP/",
+          "holdingSource": "https://www.hodgescapital.com/hubfs/Strategies/Fact_Sheets/Micro_Cap.pdf"
+        },
+        {
+          "name": "Haverty Furniture Cos Inc",
+          "symbol": "NYSE:HVT",
+          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-HVT/",
+          "holdingSource": "https://www.hodgescapital.com/hubfs/Strategies/Fact_Sheets/Micro_Cap.pdf"
+        },
+        {
+          "name": "Myers Industries Inc",
+          "symbol": "NYSE:MYE",
+          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-MYE/",
+          "holdingSource": "https://www.hodgescapital.com/hubfs/Strategies/Fact_Sheets/Micro_Cap.pdf"
+        },
+        {
+          "name": "International General Insurance Holdings",
+          "symbol": "NASDAQ:IGIC",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-IGIC/",
+          "holdingSource": "https://www.hodgescapital.com/hubfs/Strategies/Fact_Sheets/Micro_Cap.pdf"
+        },
+        {
+          "name": "Foster L B Co",
+          "symbol": "NASDAQ:FSTR",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-FSTR/",
+          "holdingSource": "https://www.hodgescapital.com/hubfs/Strategies/Fact_Sheets/Micro_Cap.pdf"
+        },
+        {
+          "name": "FrontView REIT Inc",
+          "symbol": "NYSE:FVR",
+          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-FVR/",
+          "holdingSource": "https://www.hodgescapital.com/hubfs/Strategies/Fact_Sheets/Micro_Cap.pdf"
+        },
+        {
+          "name": "Core Molding Technologies Inc",
+          "symbol": "AMEX:CMT",
+          "sourceUrl": "https://www.tradingview.com/symbols/AMEX-CMT/",
+          "holdingSource": "https://www.hodgescapital.com/hubfs/Strategies/Fact_Sheets/Micro_Cap.pdf"
+        }
+      ],
       "photoSource": null
     }
   ]
