@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:09:12Z",
+  "updatedAt": "2026-12-22T08:20:00.000Z",
   "sourceTitle": "Microcap Fund Managers",
   "managers": [
     {
@@ -3053,6 +3053,316 @@
       "xUrl": null,
       "linkedinUrl": null,
       "securities": []
+    },
+    {
+      "id": "blue-tower-asset-management",
+      "name": "Blue Tower Asset Management (Global Value Strategy)",
+      "strategy": "Concentrated global value equity strategy, 18 holdings, broad mandate across sectors, market caps and countries; MSCI ACWI TR benchmark (bluetowerasset.com)",
+      "latestReturn": "0.54%",
+      "period": "Q3 2026 (net, quarter)",
+      "ytd": "21.50% net (to 30 Sep 2026)",
+      "oneYear": "37.47% net (to 30 Sep 2026)",
+      "sinceInception": "19.02% annualized net since 2 Jan 2014 inception (to 30 Sep 2026)",
+      "benchmark": "MSCI ACWI TR +13.03% YTD / +16.75% 1-yr / +10.28% ann. since inception (to 30 Sep 2026)",
+      "returnBasis": "Net of fees (strategy factsheet, GIPS-intended composite)",
+      "returnSource": "https://www.bluetowerasset.com/s/Factsheet-2026-Q3.pdf",
+      "lettersUrl": "https://www.bluetowerasset.com/quarterly-factsheets-and-letters",
+      "sourceQuality": "PRIMARY",
+      "website": "https://www.bluetowerasset.com",
+      "positions": "Enova International (NYSE:ENVA) 18.41%, Georgia Capital PLC 17.05%, SM Energy (NYSE:SM) 12.75%, TBC Bank Group PLC 10.45%, Petrobras (NYSE:PBR) 8.90% - top holdings as of 30 Sep 2026 factsheet, top 10 = 89.31% of portfolio; not a complete or current portfolio",
+      "capScope": "Broader/unclear",
+      "sourceRow": 110,
+      "photo": null,
+      "logoUrl": null,
+      "imageSource": null,
+      "imageStatus": "photo pending",
+      "person": "Andrew Oskoui · Portfolio Manager",
+      "xUrl": null,
+      "linkedinUrl": null,
+      "securities": [
+        {
+          "name": "Enova International, Inc.",
+          "symbol": "NYSE:ENVA",
+          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-ENVA/",
+          "holdingSource": "https://www.bluetowerasset.com/s/Factsheet-2026-Q3.pdf"
+        },
+        {
+          "name": "SM Energy Company",
+          "symbol": "NYSE:SM",
+          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-SM/",
+          "holdingSource": "https://www.bluetowerasset.com/s/Factsheet-2026-Q3.pdf"
+        },
+        {
+          "name": "Petroleo Brasileiro SA (Petrobras)",
+          "symbol": "NYSE:PBR",
+          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-PBR/",
+          "holdingSource": "https://www.bluetowerasset.com/s/Factsheet-2026-Q3.pdf"
+        },
+        {
+          "name": "Wesco International, Inc.",
+          "symbol": "NYSE:WCC",
+          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-WCC/",
+          "holdingSource": "https://www.bluetowerasset.com/s/Factsheet-2026-Q3.pdf"
+        },
+        {
+          "name": "Meta Platforms, Inc.",
+          "symbol": "NASDAQ:META",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-META/",
+          "holdingSource": "https://www.bluetowerasset.com/s/Factsheet-2026-Q3.pdf"
+        },
+        {
+          "name": "Bel Fuse Inc.",
+          "symbol": "NASDAQ:BELFB",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-BELFB/",
+          "holdingSource": "https://www.bluetowerasset.com/s/Factsheet-2026-Q3.pdf"
+        },
+        {
+          "name": "The Charles Schwab Corporation",
+          "symbol": "NYSE:SCHW",
+          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-SCHW/",
+          "holdingSource": "https://www.bluetowerasset.com/s/Factsheet-2026-Q3.pdf"
+        }
+      ],
+      "photoSource": null
+    },
+    {
+      "id": "royce-investment-partners-royce-micro-cap-fund",
+      "name": "Royce Investment Partners (Royce Micro-Cap Fund)",
+      "strategy": "US micro-cap core; market caps not greater than the largest stock in the Russell Microcap Index; 158 holdings, 89% active share, 12.0% non-US, weighted average P/B 2.1x, 2025 turnover 38% (3Q26 factsheet, 30 Sep 2026)",
+      "latestReturn": "-7.28%",
+      "period": "3Q 2026 (RYOTX Investment Class, quarter, not annualized)",
+      "ytd": "34.84% (to 30 Sep 2026)",
+      "oneYear": "37.31% (to 30 Sep 2026)",
+      "sinceInception": "11.33% average annual total return since 31 Dec 1991 inception (to 30 Sep 2026)",
+      "benchmark": "Russell Microcap -7.20% 3Q / +18.32% YTD / +25.72% 1-yr / +24.29% 3-yr; Russell 2000 -7.23% / +13.71% / +16.20% / +17.72% (same factsheet, same dates)",
+      "returnBasis": "RYOTX Investment Class total return, net of expenses (gross expense ratio 1.26%, net 1.24%); Service Class RMCFX 3Q -7.37% / YTD +34.59% / 1-yr +36.93%",
+      "returnSource": "https://www.royceinvest.com/pdf/factsheets/rmc-isifs.pdf",
+      "lettersUrl": "https://www.royceinvest.com/insights",
+      "sourceQuality": "PRIMARY",
+      "website": "https://www.royceinvest.com",
+      "positions": "Top 10 positions at 30 Sep 2026, % of net assets: CareDx 1.3, Cohu 1.3, EZCORP Cl. A 1.3, Digi International 1.2, Altius Minerals 1.2, Lindblad Expeditions 1.2, American Outdoor Brands 1.2 (the factsheet lists ten; only the first seven survived text extraction) - not a complete or current portfolio. Net assets $392M, 158 holdings",
+      "capScope": "Microcap",
+      "sourceRow": 111,
+      "photo": null,
+      "logoUrl": null,
+      "imageSource": null,
+      "imageStatus": "photo pending",
+      "person": "Jim Stoeffel and Andrew Palen · Portfolio Managers (3Q26 factsheet)",
+      "xUrl": null,
+      "linkedinUrl": null,
+      "securities": [
+        {
+          "name": "CareDx, Inc.",
+          "symbol": "NASDAQ:CDNA",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-CDNA/",
+          "holdingSource": "https://www.royceinvest.com/pdf/factsheets/rmc-isifs.pdf"
+        },
+        {
+          "name": "Cohu, Inc.",
+          "symbol": "NASDAQ:COHU",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-COHU/",
+          "holdingSource": "https://www.royceinvest.com/pdf/factsheets/rmc-isifs.pdf"
+        },
+        {
+          "name": "EZCORP, Inc. Class A",
+          "symbol": "NASDAQ:EZPW",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-EZPW/",
+          "holdingSource": "https://www.royceinvest.com/pdf/factsheets/rmc-isifs.pdf"
+        },
+        {
+          "name": "Digi International Inc.",
+          "symbol": "NASDAQ:DGII",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-DGII/",
+          "holdingSource": "https://www.royceinvest.com/pdf/factsheets/rmc-isifs.pdf"
+        },
+        {
+          "name": "Altius Minerals Corporation",
+          "symbol": "TSX:ALS",
+          "sourceUrl": "https://www.tradingview.com/symbols/TSX-ALS/",
+          "holdingSource": "https://www.royceinvest.com/pdf/factsheets/rmc-isifs.pdf"
+        },
+        {
+          "name": "Lindblad Expeditions Holdings, Inc.",
+          "symbol": "NASDAQ:LIND",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-LIND/",
+          "holdingSource": "https://www.royceinvest.com/pdf/factsheets/rmc-isifs.pdf"
+        },
+        {
+          "name": "American Outdoor Brands, Inc.",
+          "symbol": "NASDAQ:AOUT",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-AOUT/",
+          "holdingSource": "https://www.royceinvest.com/pdf/factsheets/rmc-isifs.pdf"
+        }
+      ],
+      "photoSource": null
+    },
+    {
+      "id": "wasatch-global-investors-wasatch-micro-cap-fund",
+      "name": "Wasatch Global Investors (Wasatch Micro Cap Fund)",
+      "strategy": "US micro-cap growth, a blend of high-growth and core-growth names; 65 holdings, $1B weighted average market cap, $570M total assets across all share classes (3Q26 factsheet, as of 30 Sep 2026)",
+      "latestReturn": "-12.16%",
+      "period": "3Q 2026 (WMICX Investor Class, quarter, not annualized)",
+      "ytd": "8.30% (to 30 Sep 2026)",
+      "oneYear": "10.34% (to 30 Sep 2026)",
+      "sinceInception": "14.66% average annual since 19 Jun 1995 inception (to 30 Sep 2026)",
+      "benchmark": "Russell Microcap Growth -12.15% QTD / +8.50% YTD / +10.83% 1-yr / +23.06% 3-yr / +2.60% 5-yr / +8.14% 10-yr; Russell Microcap -7.20% / +18.32% / +25.72% / +24.29% / +6.56% / +10.45% (same factsheet, same dates)",
+      "returnBasis": "WMICX Investor Class total return, net of expenses (gross and net expense ratio 1.64%); Institutional WGICX 3Q -12.22% / YTD +8.41% / 1-yr +10.45% / 3-yr +15.74% / 5-yr -0.06% / 10-yr +12.98% / since inception +14.67%",
+      "returnSource": "https://wasatchglobal.com/wp-content/uploads/strategy-and-fund-documents/Micro-Cap-Fund-Factsheet.pdf",
+      "lettersUrl": "https://wasatchglobal.com/mutual-funds-literature-documents/",
+      "sourceQuality": "PRIMARY",
+      "website": "https://wasatchglobal.com",
+      "positions": "Top ten holdings as of 30 Jun 2026, % of net assets: Red Violet 4.0, Suncrete 4.0, Esquire Financial Holdings 3.8, NPK International 3.2, Standex International 3.2, TAT Technologies 2.7, Mama's Creations 2.7, Pennant Group 2.7, XPEL 2.6, Nayax 2.5; top ten = 31% of net assets. The holdings date (30 Jun 2026) is three months before the return date, and the list is not a complete or current portfolio",
+      "capScope": "Microcap",
+      "sourceRow": 112,
+      "photo": null,
+      "logoUrl": null,
+      "imageSource": null,
+      "imageStatus": "photo pending",
+      "person": "Ken Korngiebel, CFA · Lead Portfolio Manager (with Thomas Bradley and Natalie Pesqué, CFA)",
+      "xUrl": null,
+      "linkedinUrl": null,
+      "securities": [
+        {
+          "name": "Red Violet, Inc.",
+          "symbol": "NASDAQ:RDVT",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-RDVT/",
+          "holdingSource": "https://wasatchglobal.com/wp-content/uploads/strategy-and-fund-documents/Micro-Cap-Fund-Factsheet.pdf"
+        },
+        {
+          "name": "Esquire Financial Holdings, Inc.",
+          "symbol": "NASDAQ:ESQ",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-ESQ/",
+          "holdingSource": "https://wasatchglobal.com/wp-content/uploads/strategy-and-fund-documents/Micro-Cap-Fund-Factsheet.pdf"
+        },
+        {
+          "name": "Standex International Corp.",
+          "symbol": "NYSE:SXI",
+          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-SXI/",
+          "holdingSource": "https://wasatchglobal.com/wp-content/uploads/strategy-and-fund-documents/Micro-Cap-Fund-Factsheet.pdf"
+        },
+        {
+          "name": "TAT Technologies Ltd.",
+          "symbol": "NASDAQ:TATT",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-TATT/",
+          "holdingSource": "https://wasatchglobal.com/wp-content/uploads/strategy-and-fund-documents/Micro-Cap-Fund-Factsheet.pdf"
+        },
+        {
+          "name": "Mama's Creations, Inc.",
+          "symbol": "NASDAQ:MAMA",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-MAMA/",
+          "holdingSource": "https://wasatchglobal.com/wp-content/uploads/strategy-and-fund-documents/Micro-Cap-Fund-Factsheet.pdf"
+        },
+        {
+          "name": "Pennant Group, Inc.",
+          "symbol": "NASDAQ:PNTG",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-PNTG/",
+          "holdingSource": "https://wasatchglobal.com/wp-content/uploads/strategy-and-fund-documents/Micro-Cap-Fund-Factsheet.pdf"
+        },
+        {
+          "name": "XPEL, Inc.",
+          "symbol": "NASDAQ:XPEL",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-XPEL/",
+          "holdingSource": "https://wasatchglobal.com/wp-content/uploads/strategy-and-fund-documents/Micro-Cap-Fund-Factsheet.pdf"
+        }
+      ],
+      "photoSource": null
+    },
+    {
+      "id": "towle-co-small-cap-value",
+      "name": "Towle & Co. (Towle Small-Cap Value Composite)",
+      "strategy": "Deep-value US small-cap composite running since 1981; VALT (Value + Traction) ranking applied to a widened value screen (towleco.com)",
+      "latestReturn": "-2.14%",
+      "period": "Q3 2026 (3-mo)",
+      "ytd": "19.53%",
+      "oneYear": "21.17% net (1-yr to 30 Sep 2026)",
+      "sinceInception": "13.37% net annualized / 14.50% gross annualized since 1/1/1982 inception (to 30 Sep 2026)",
+      "benchmark": "Russell 2000 Value -4.91% Q3 / +16.96% YTD / +20.77% 1-yr; S&P 500 +2.30% Q3 / +12.75% YTD (to 30 Sep 2026)",
+      "returnBasis": "Net of fees (Towle Small-Cap Value Composite, investor letter)",
+      "returnSource": "https://www.towleco.com/documents/FG/towle/communications/657167_Towle_Investor_Letter_Q3_2026.pdf",
+      "lettersUrl": "https://www.towleco.com/",
+      "sourceQuality": "PRIMARY",
+      "website": "https://www.towleco.com/",
+      "positions": "No current holdings table is disclosed in the Q3 2026 letter. It names the nine Q3 2025 VALT buys (HOUS, UNFI, SNX, BWA, MYRG, SANM, LYFT, OSK, ACI) and ten sells (SNBR, GT, WOOF, AAP, ASTL, CBRL, TSN, UAA, FL, AVT) as a retrospective on the system, not as the current portfolio - not a complete or current portfolio",
+      "capScope": "Small-cap",
+      "sourceRow": 113,
+      "photo": null,
+      "logoUrl": null,
+      "imageSource": null,
+      "imageStatus": "photo pending",
+      "person": "Towle Investment Team - Luke Barthelmess, Head of Investment Management",
+      "xUrl": null,
+      "linkedinUrl": null,
+      "securities": [],
+      "photoSource": null
+    },
+    {
+      "id": "palm-harbour-capital",
+      "name": "Palm Harbour Capital (Palm Harbour Capital Fund, Cobas LUX SICAV)",
+      "strategy": "Concentrated long-only global value; cash-rich, out-of-favour small and micro caps, roughly half the fund in net-cash companies (Q3 2026 letter)",
+      "latestReturn": "4.02%",
+      "period": "Q3 2026 (3-mo)",
+      "ytd": null,
+      "oneYear": "13.2% (1-yr to 30 Sep 2026, NAV)",
+      "sinceInception": "112.4% cumulative / 10.6% annualized since inception (to 30 Sep 2026)",
+      "benchmark": null,
+      "returnBasis": "Net of fees, NAV total return in EUR (quarterly investor letter); the fund states it has no benchmark in its KIID",
+      "returnSource": "https://www.palmharbourcapital.com/files/PHC%20Letter%20Q3_2026_ENG_FINAL.pdf",
+      "lettersUrl": "https://www.palmharbourcapital.com/en/our-fund",
+      "sourceQuality": "PRIMARY",
+      "website": "https://www.palmharbourcapital.com",
+      "positions": "Initiated CTS Eventim (ticketing and live entertainment) and Oriental Watch (Chinese Rolex retailer) in Q3 2026; exited Watches of Switzerland, Norma Group and Piraeus Port Authority; about 10% French listed exposure, the largest parts via Louis Hachette/Lagardere and Odet/Vivendi - discussed in the Q3 2026 letter, not a complete or current portfolio",
+      "capScope": "Small/Micro-cap",
+      "sourceRow": 114,
+      "photo": null,
+      "logoUrl": null,
+      "imageSource": null,
+      "imageStatus": "photo pending",
+      "person": null,
+      "xUrl": null,
+      "linkedinUrl": null,
+      "securities": [
+        {
+          "name": "CTS Eventim AG & Co. KGaA",
+          "symbol": "XETRA:EVD",
+          "sourceUrl": "https://www.tradingview.com/symbols/XETR-EVD/",
+          "holdingSource": "https://www.palmharbourcapital.com/files/PHC%20Letter%20Q3_2026_ENG_FINAL.pdf"
+        },
+        {
+          "name": "Oriental Watch Holdings Limited",
+          "symbol": "HKEX:398",
+          "sourceUrl": "https://www.tradingview.com/symbols/HKEX-398/",
+          "holdingSource": "https://www.palmharbourcapital.com/files/PHC%20Letter%20Q3_2026_ENG_FINAL.pdf"
+        }
+      ],
+      "photoSource": null
+    },
+    {
+      "id": "bridge-city-capital-microcap",
+      "name": "Bridge City Capital (Small Cap Growth Composite)",
+      "strategy": "US small and micro-cap growth; 65-100 stock diversified portfolio, sector neutral versus the Russell 2000 Growth, scored on quality, growth, financial strength and valuation (quarterly commentary)",
+      "latestReturn": "3.66%",
+      "period": "Q4 2025 (3-mo)",
+      "ytd": "4.51%",
+      "oneYear": "4.51% net (1-yr to 31 Dec 2025)",
+      "sinceInception": "13.38% net annualized since inception (to 31 Dec 2025)",
+      "benchmark": "Russell 2000 Growth +1.22% Q4 / +13.01% YTD / +13.01% 1-yr / +15.59% 3-yr annualized (to 31 Dec 2025)",
+      "returnBasis": "Net of fees (Small Cap Growth Composite, quarterly commentary)",
+      "returnSource": "https://www.bridgecitycap.com/s/2025-Q4_BCC_Quarterly_Final.pdf",
+      "lettersUrl": "https://www.bridgecitycap.com/quarterly-commentary",
+      "sourceQuality": "PRIMARY",
+      "website": "https://www.bridgecitycap.com",
+      "positions": null,
+      "capScope": "Small-cap",
+      "sourceRow": 115,
+      "photo": null,
+      "logoUrl": null,
+      "imageSource": null,
+      "imageStatus": "photo pending",
+      "person": "Alex Woodward, Steve Brink, Sara Hasan, Brant DeMuth, Will Jellison (investment team)",
+      "xUrl": null,
+      "linkedinUrl": null,
+      "securities": [],
+      "photoSource": null
     }
   ]
 }
