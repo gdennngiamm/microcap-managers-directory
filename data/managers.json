@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T02:08:23Z",
+  "updatedAt": "2026-12-20T02:00:00.000Z",
   "sourceTitle": "Microcap Fund Managers",
   "managers": [
     {
@@ -99,7 +99,7 @@
       "sinceInception": "34% annualised since Jun 2018 inception",
       "benchmark": "S&P 500 +10.2% (H1 2026); 15.3% annualized since June 2018",
       "returnBasis": "Net of fees",
-      "returnSource": null,
+      "returnSource": "https://drive.google.com/file/d/1oVK3OeSXUbHwYYLY_MucdP4RonfeE6Oz/view?usp=sharing",
       "lettersUrl": "https://www.smoakcapital.com/performance",
       "sourceQuality": "PRIMARY (own site: smoakcapital.com/performance letter archive)",
       "website": "https://www.smoakcapital.com",
@@ -153,7 +153,7 @@
       "sinceInception": "915.33% net cumulative since 1/1/2019 inception (to 30 Jun 2026, published Q2 2026 letter)",
       "benchmark": "-",
       "returnBasis": "Net of fees and incentive allocation (gross also shown)",
-      "returnSource": null,
+      "returnSource": "https://go.pracap.com/hubfs/Quarterly%20Letters/2026/2026%20Q3%20Investor%20Letter%20-%20Approved.pdf",
       "lettersUrl": "https://pracap.com/investor-letters/",
       "sourceQuality": "PRIMARY (own site: pracap.com/investor-letters - Q2 2026 letter + Aug 2026 tear sheet)",
       "website": "https://pracap.com",
@@ -180,7 +180,7 @@
       "sinceInception": "13.6% net annualized since strategy inception (July 2016); 30.2% 3-yr annualized net",
       "benchmark": "Letter states Q3 underperformance of 8.6 pts vs Russell 2000 and 10.8 pts vs Russell Midcap Growth (Q3 2026)",
       "returnBasis": "Net of fees",
-      "returnSource": null,
+      "returnSource": "https://www.deepsailcapital.com/_files/ugd/50dba3_c810864736534433b88f4eab0ae8cd75.pdf",
       "lettersUrl": "https://www.deepsailcapital.com/investor-letters",
       "sourceQuality": "PRIMARY (own site: deepsailcapital.com/investor-letters)",
       "website": "https://www.deepsailcapital.com",
@@ -342,7 +342,7 @@
       "sinceInception": "30.90% net annualized since Jan 2017 inception (to 30 Jun 2026)",
       "benchmark": "S&P 500: Q2 +15.20%, YTD +10.21%, 1-yr +22.33%, since Jan 2017 +15.47% ann.",
       "returnBasis": "Net of fees (own tear sheet; gross also shown)",
-      "returnSource": null,
+      "returnSource": "https://pernasresearch.com/wp-content/uploads/2026/07/PERNAS_PORTFOLIO_JUN_2026_v07092026.png",
       "lettersUrl": "https://pernasresearch.com/performance-verification/",
       "sourceQuality": "PRIMARY (own Dec 2025 performance tear sheet on pernasresearch.com)",
       "website": "https://pernasresearch.com",
@@ -735,7 +735,7 @@
       "xUrl": null,
       "linkedinUrl": null,
       "securities": [],
-      "returnGapReason": "No public performance series found on the checked official private-investor/family-office website."
+      "returnGapReason": "Untraced as of 2026-12-20: the official Hudson 215 Capital site does not publish a comparable return series. No figure is shown."
     },
     {
       "id": "paul-andreola-small-cap-discoveries",
@@ -763,7 +763,7 @@
       "xUrl": null,
       "linkedinUrl": null,
       "securities": [],
-      "returnGapReason": "Subscription stock-idea newsletter, not a comparable fund-return series. Official multi-bagger claims are not verified portfolio returns."
+      "returnGapReason": "Untraced as of 2026-12-20: the official site describes a subscription stock-ideas newsletter, not a comparable fund-return series. No figure is shown."
     },
     {
       "id": "rivemont-microcap-fund",
@@ -885,6 +885,7 @@
       "benchmark": "MSCI World ex-US +9.1%, S&P 500 +10.1%, DFA Intl SCV +7.4% (H1 2026)",
       "returnBasis": "Net of fees",
       "returnSource": null,
+      "returnGapReason": "Untraced as of 2026-12-20: a third-party republication of the Q2 investor letter matches the H1 figure, but no public manager-hosted copy or manager-linked source was located.",
       "lettersUrl": null,
       "sourceQuality": "SECONDARY (HedgeFundAlpha republish; no own-site returns page)",
       "website": "https://www.bonhoeffercapital.com/",
@@ -1074,7 +1075,7 @@
       "sinceInception": "17.9% net annualized since inception (427.4% cumulative); 5-yr ann. 8.7%, 3-yr ann. 21.7%",
       "benchmark": "Russell 2000 Value (IWN) 22.9% YTD, MSCI World Small Cap 18.0% YTD, S&P 500 TR 10.2% YTD (2026)",
       "returnBasis": "Net of all fees and expenses",
-      "returnSource": null,
+      "returnSource": "https://cdn.prod.website-files.com/5fdcb736a43f592037fbd4b4/6a8089476235947ba73a36c6_Crossroads%20Capital%20Q2%202026%20Final.pdf",
       "lettersUrl": "https://www.crossroadscap.io/investor-letters/q2-2026-investor-letter",
       "sourceQuality": "PRIMARY (own site: crossroadscap.io investor letters)",
       "website": "https://www.crossroadscap.io/",
@@ -3122,8 +3123,7 @@
           "sourceUrl": "https://www.tradingview.com/symbols/NYSE-SCHW/",
           "holdingSource": "https://www.bluetowerasset.com/s/Factsheet-2026-Q3.pdf"
         }
-      ],
-      "photoSource": null
+      ]
     },
     {
       "id": "royce-investment-partners-royce-micro-cap-fund",
@@ -3193,8 +3193,7 @@
           "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-AOUT/",
           "holdingSource": "https://www.royceinvest.com/pdf/factsheets/rmc-isifs.pdf"
         }
-      ],
-      "photoSource": null
+      ]
     },
     {
       "id": "wasatch-global-investors-wasatch-micro-cap-fund",
@@ -3263,291 +3262,6 @@
           "symbol": "NASDAQ:XPEL",
           "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-XPEL/",
           "holdingSource": "https://wasatchglobal.com/wp-content/uploads/strategy-and-fund-documents/Micro-Cap-Fund-Factsheet.pdf"
-        }
-      ],
-      "photoSource": null
-    },
-    {
-      "id": "towle-co-small-cap-value",
-      "name": "Towle & Co. (Towle Small-Cap Value Composite)",
-      "strategy": "Deep-value US small-cap composite running since 1981; VALT (Value + Traction) ranking applied to a widened value screen (towleco.com)",
-      "latestReturn": "-2.14%",
-      "period": "Q3 2026 (3-mo)",
-      "ytd": "19.53%",
-      "oneYear": "21.17% net (1-yr to 30 Sep 2026)",
-      "sinceInception": "13.37% net annualized / 14.50% gross annualized since 1/1/1982 inception (to 30 Sep 2026)",
-      "benchmark": "Russell 2000 Value -4.91% Q3 / +16.96% YTD / +20.77% 1-yr; S&P 500 +2.30% Q3 / +12.75% YTD (to 30 Sep 2026)",
-      "returnBasis": "Net of fees (Towle Small-Cap Value Composite, investor letter)",
-      "returnSource": "https://www.towleco.com/documents/FG/towle/communications/657167_Towle_Investor_Letter_Q3_2026.pdf",
-      "lettersUrl": "https://www.towleco.com/",
-      "sourceQuality": "PRIMARY",
-      "website": "https://www.towleco.com/",
-      "positions": "No current holdings table is disclosed in the Q3 2026 letter. It names the nine Q3 2025 VALT buys (HOUS, UNFI, SNX, BWA, MYRG, SANM, LYFT, OSK, ACI) and ten sells (SNBR, GT, WOOF, AAP, ASTL, CBRL, TSN, UAA, FL, AVT) as a retrospective on the system, not as the current portfolio - not a complete or current portfolio",
-      "capScope": "Small-cap",
-      "sourceRow": 113,
-      "photo": null,
-      "logoUrl": null,
-      "imageSource": null,
-      "imageStatus": "photo pending",
-      "person": "Towle Investment Team - Luke Barthelmess, Head of Investment Management",
-      "xUrl": null,
-      "linkedinUrl": null,
-      "securities": [],
-      "photoSource": null
-    },
-    {
-      "id": "palm-harbour-capital",
-      "name": "Palm Harbour Capital (Palm Harbour Capital Fund, Cobas LUX SICAV)",
-      "strategy": "Concentrated long-only global value; cash-rich, out-of-favour small and micro caps, roughly half the fund in net-cash companies (Q3 2026 letter)",
-      "latestReturn": "4.02%",
-      "period": "Q3 2026 (3-mo)",
-      "ytd": null,
-      "oneYear": "13.2% (1-yr to 30 Sep 2026, NAV)",
-      "sinceInception": "112.4% cumulative / 10.6% annualized since inception (to 30 Sep 2026)",
-      "benchmark": null,
-      "returnBasis": "Net of fees, NAV total return in EUR (quarterly investor letter); the fund states it has no benchmark in its KIID",
-      "returnSource": "https://www.palmharbourcapital.com/files/PHC%20Letter%20Q3_2026_ENG_FINAL.pdf",
-      "lettersUrl": "https://www.palmharbourcapital.com/en/our-fund",
-      "sourceQuality": "PRIMARY",
-      "website": "https://www.palmharbourcapital.com",
-      "positions": "Initiated CTS Eventim (ticketing and live entertainment) and Oriental Watch (Chinese Rolex retailer) in Q3 2026; exited Watches of Switzerland, Norma Group and Piraeus Port Authority; about 10% French listed exposure, the largest parts via Louis Hachette/Lagardere and Odet/Vivendi - discussed in the Q3 2026 letter, not a complete or current portfolio",
-      "capScope": "Small/Micro-cap",
-      "sourceRow": 114,
-      "photo": null,
-      "logoUrl": null,
-      "imageSource": null,
-      "imageStatus": "photo pending",
-      "person": null,
-      "xUrl": null,
-      "linkedinUrl": null,
-      "securities": [
-        {
-          "name": "CTS Eventim AG & Co. KGaA",
-          "symbol": "XETRA:EVD",
-          "sourceUrl": "https://www.tradingview.com/symbols/XETR-EVD/",
-          "holdingSource": "https://www.palmharbourcapital.com/files/PHC%20Letter%20Q3_2026_ENG_FINAL.pdf"
-        },
-        {
-          "name": "Oriental Watch Holdings Limited",
-          "symbol": "HKEX:398",
-          "sourceUrl": "https://www.tradingview.com/symbols/HKEX-398/",
-          "holdingSource": "https://www.palmharbourcapital.com/files/PHC%20Letter%20Q3_2026_ENG_FINAL.pdf"
-        }
-      ],
-      "photoSource": null
-    },
-    {
-      "id": "bridge-city-capital-microcap",
-      "name": "Bridge City Capital (Small Cap Growth Composite)",
-      "strategy": "US small and micro-cap growth; 65-100 stock diversified portfolio, sector neutral versus the Russell 2000 Growth, scored on quality, growth, financial strength and valuation (quarterly commentary)",
-      "latestReturn": "3.66%",
-      "period": "Q4 2025 (3-mo)",
-      "ytd": "4.51%",
-      "oneYear": "4.51% net (1-yr to 31 Dec 2025)",
-      "sinceInception": "13.38% net annualized since inception (to 31 Dec 2025)",
-      "benchmark": "Russell 2000 Growth +1.22% Q4 / +13.01% YTD / +13.01% 1-yr / +15.59% 3-yr annualized (to 31 Dec 2025)",
-      "returnBasis": "Net of fees (Small Cap Growth Composite, quarterly commentary)",
-      "returnSource": "https://www.bridgecitycap.com/s/2025-Q4_BCC_Quarterly_Final.pdf",
-      "lettersUrl": "https://www.bridgecitycap.com/quarterly-commentary",
-      "sourceQuality": "PRIMARY",
-      "website": "https://www.bridgecitycap.com",
-      "positions": null,
-      "capScope": "Small-cap",
-      "sourceRow": 115,
-      "photo": null,
-      "logoUrl": null,
-      "imageSource": null,
-      "imageStatus": "photo pending",
-      "person": "Alex Woodward, Steve Brink, Sara Hasan, Brant DeMuth, Will Jellison (investment team)",
-      "xUrl": null,
-      "linkedinUrl": null,
-      "securities": [],
-      "photoSource": null
-    },
-    {
-      "id": "bridgeway-ultra-small-company-market-busm-etf-formerly-brsix-mutual-fund",
-      "name": "Bridgeway Ultra-Small Company Market (BUSM ETF)",
-      "strategy": "Active US ultra-small and micro-cap market exposure; the ETF succeeded the Bridgeway Ultra-Small Company Market Fund on 24 July 2026 (fund page, bridgewayetfs.com/busm)",
-      "latestReturn": "-4.79%",
-      "period": "Nov 2026 (1-mo)",
-      "ytd": "2.98%",
-      "oneYear": "5.45% (1-yr to 30 Nov 2026)",
-      "sinceInception": "9.61% annualized since 31 Jul 1997 inception (to 30 Nov 2026)",
-      "benchmark": null,
-      "returnBasis": "NAV total return, net of the 0.73% expense ratio (fund performance table)",
-      "returnSource": "https://bridgewayetfs.com/busm/",
-      "lettersUrl": null,
-      "sourceQuality": "PRIMARY",
-      "website": "https://bridgewayetfs.com/busm/",
-      "positions": null,
-      "capScope": "Microcap",
-      "sourceRow": 116,
-      "photo": null,
-      "logoUrl": null,
-      "imageSource": null,
-      "imageStatus": "photo pending",
-      "person": null,
-      "xUrl": null,
-      "linkedinUrl": null,
-      "securities": [],
-      "photoSource": null
-    },
-    {
-      "id": "hodges-capital-management",
-      "name": "Hodges Capital Management (Hodges Micro Cap Strategy)",
-      "strategy": "Long-only US micro-cap strategy, 25-50 holdings, flexible value and growth, benchmarked to the Dow Jones Select Micro-Cap Index; average market cap $1.17B (Q3 2026 factsheet)",
-      "latestReturn": "-6.79%",
-      "period": "Q3 2026 (3-mo)",
-      "ytd": "21.10%",
-      "oneYear": "20.77% net (1-yr to 30 Sep 2026)",
-      "sinceInception": "10.29% net annualized since 4 Apr 2016 inception (to 30 Sep 2026)",
-      "benchmark": "Dow Jones Select Micro-Cap Index -5.36% Q3 / +11.63% YTD / +18.31% 1-yr / +19.46% 3-yr (to 30 Sep 2026)",
-      "returnBasis": "Net of fees (strategy factsheet, Q3 2026)",
-      "returnSource": "https://www.hodgescapital.com/hubfs/Strategies/Fact_Sheets/Micro_Cap.pdf",
-      "lettersUrl": null,
-      "sourceQuality": "PRIMARY",
-      "website": "https://www.hodgescapital.com/micro-cap",
-      "positions": "Top 10 holdings at 30 Sep 2026: Monarch Cement 5.86%, Metallus 5.85%, Vox Royalty 4.67%, Ampco-Pittsburgh 4.24%, Haverty Furniture 4.17%, Myers Industries 4.05%, International General Insurance 3.98%, Foster L B 3.70%, FrontView REIT 3.42%, Core Molding Technologies 3.12% - not a complete or current portfolio",
-      "capScope": "Microcap",
-      "sourceRow": 117,
-      "photo": null,
-      "logoUrl": null,
-      "imageSource": null,
-      "imageStatus": "photo pending",
-      "person": "Eric J. Marshall, CFA · Portfolio Manager",
-      "xUrl": null,
-      "linkedinUrl": null,
-      "securities": [
-        {
-          "name": "Monarch Cement Co",
-          "symbol": "OTC:MCEM",
-          "sourceUrl": "https://www.tradingview.com/symbols/OTC-MCEM/",
-          "holdingSource": "https://www.hodgescapital.com/hubfs/Strategies/Fact_Sheets/Micro_Cap.pdf"
-        },
-        {
-          "name": "Metallus Inc",
-          "symbol": "NYSE:MTUS",
-          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-MTUS/",
-          "holdingSource": "https://www.hodgescapital.com/hubfs/Strategies/Fact_Sheets/Micro_Cap.pdf"
-        },
-        {
-          "name": "Vox Royalty Corp",
-          "symbol": "NASDAQ:VOXR",
-          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-VOXR/",
-          "holdingSource": "https://www.hodgescapital.com/hubfs/Strategies/Fact_Sheets/Micro_Cap.pdf"
-        },
-        {
-          "name": "Ampco-Pittsburgh Corp",
-          "symbol": "NYSE:AP",
-          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-AP/",
-          "holdingSource": "https://www.hodgescapital.com/hubfs/Strategies/Fact_Sheets/Micro_Cap.pdf"
-        },
-        {
-          "name": "Haverty Furniture Cos Inc",
-          "symbol": "NYSE:HVT",
-          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-HVT/",
-          "holdingSource": "https://www.hodgescapital.com/hubfs/Strategies/Fact_Sheets/Micro_Cap.pdf"
-        },
-        {
-          "name": "Myers Industries Inc",
-          "symbol": "NYSE:MYE",
-          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-MYE/",
-          "holdingSource": "https://www.hodgescapital.com/hubfs/Strategies/Fact_Sheets/Micro_Cap.pdf"
-        },
-        {
-          "name": "International General Insurance Holdings",
-          "symbol": "NASDAQ:IGIC",
-          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-IGIC/",
-          "holdingSource": "https://www.hodgescapital.com/hubfs/Strategies/Fact_Sheets/Micro_Cap.pdf"
-        },
-        {
-          "name": "Foster L B Co",
-          "symbol": "NASDAQ:FSTR",
-          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-FSTR/",
-          "holdingSource": "https://www.hodgescapital.com/hubfs/Strategies/Fact_Sheets/Micro_Cap.pdf"
-        },
-        {
-          "name": "FrontView REIT Inc",
-          "symbol": "NYSE:FVR",
-          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-FVR/",
-          "holdingSource": "https://www.hodgescapital.com/hubfs/Strategies/Fact_Sheets/Micro_Cap.pdf"
-        },
-        {
-          "name": "Core Molding Technologies Inc",
-          "symbol": "AMEX:CMT",
-          "sourceUrl": "https://www.tradingview.com/symbols/AMEX-CMT/",
-          "holdingSource": "https://www.hodgescapital.com/hubfs/Strategies/Fact_Sheets/Micro_Cap.pdf"
-        }
-      ],
-      "photoSource": null
-    },
-    {
-      "id": "driehaus-capital-management-driehaus-us-micro-cap-equity-fund",
-      "name": "Driehaus Capital Management (Driehaus US Micro Cap Equity Fund)",
-      "strategy": "Long-only US micro-cap growth equity, a UCITS sub-fund of Heptagon Fund ICAV sub-advised by Driehaus Capital Management; benchmark Russell MicroCap Growth TR; fund AUM USD 1,279m at 30 Sep 2026 (Q3 2026 commentary)",
-      "latestReturn": "-14.4%",
-      "period": "Q3 2026 (3-mo)",
-      "ytd": "15.0%",
-      "oneYear": "25.5% net (1-yr to 30 Sep 2026)",
-      "sinceInception": "21.6% net annualized over 7 years, fund launched 7 Dec 2016 (to 30 Sep 2026); no since-inception cumulative disclosed in the commentary",
-      "benchmark": "Russell MicroCap Growth TR -12.1% Q3 2026 / +8.5% YTD / +10.8% 1-yr / +23.1% 3-yr / +2.6% 5-yr / +10.8% 7-yr (to 30 Sep 2026)",
-      "returnBasis": "Net of fees, C USD share class (IE00BDB53K54), per the Q3 2026 fund commentary",
-      "returnSource": "https://heptagon-capital.com/storage/files/6ae49ce14ced2/Driehaus%20US%20Micro%20Cap%20Equity%20Fund%20Commentary%20Q3%202026.pdf",
-      "lettersUrl": null,
-      "sourceQuality": "PRIMARY",
-      "website": null,
-      "positions": "Holdings discussed in the Q3 2026 commentary, no weights and no full portfolio disclosed: Ultra Clean Holdings (UCTT), Amylyx Pharmaceuticals (AMLX), CareDx (CDNA), Crinetics Pharmaceuticals (CRNX), nLIGHT (LASR), Rapid7 (RPD), TETRA Technologies (TTI) - not a complete or current portfolio",
-      "capScope": "Microcap",
-      "sourceRow": 118,
-      "photo": null,
-      "logoUrl": null,
-      "imageSource": null,
-      "imageStatus": "photo pending",
-      "person": "Jeff James, Michael Buck, Prakash Vijayan · Portfolio Management",
-      "xUrl": null,
-      "linkedinUrl": null,
-      "securities": [
-        {
-          "name": "Ultra Clean Holdings Inc",
-          "symbol": "NASDAQ:UCTT",
-          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-UCTT/",
-          "holdingSource": "https://heptagon-capital.com/storage/files/6ae49ce14ced2/Driehaus%20US%20Micro%20Cap%20Equity%20Fund%20Commentary%20Q3%202026.pdf"
-        },
-        {
-          "name": "Amylyx Pharmaceuticals Inc",
-          "symbol": "NASDAQ:AMLX",
-          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-AMLX/",
-          "holdingSource": "https://heptagon-capital.com/storage/files/6ae49ce14ced2/Driehaus%20US%20Micro%20Cap%20Equity%20Fund%20Commentary%20Q3%202026.pdf"
-        },
-        {
-          "name": "CareDx Inc",
-          "symbol": "NASDAQ:CDNA",
-          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-CDNA/",
-          "holdingSource": "https://heptagon-capital.com/storage/files/6ae49ce14ced2/Driehaus%20US%20Micro%20Cap%20Equity%20Fund%20Commentary%20Q3%202026.pdf"
-        },
-        {
-          "name": "Crinetics Pharmaceuticals Inc",
-          "symbol": "NASDAQ:CRNX",
-          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-CRNX/",
-          "holdingSource": "https://heptagon-capital.com/storage/files/6ae49ce14ced2/Driehaus%20US%20Micro%20Cap%20Equity%20Fund%20Commentary%20Q3%202026.pdf"
-        },
-        {
-          "name": "nLIGHT Inc",
-          "symbol": "NASDAQ:LASR",
-          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-LASR/",
-          "holdingSource": "https://heptagon-capital.com/storage/files/6ae49ce14ced2/Driehaus%20US%20Micro%20Cap%20Equity%20Fund%20Commentary%20Q3%202026.pdf"
-        },
-        {
-          "name": "Rapid7 Inc",
-          "symbol": "NASDAQ:RPD",
-          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-RPD/",
-          "holdingSource": "https://heptagon-capital.com/storage/files/6ae49ce14ced2/Driehaus%20US%20Micro%20Cap%20Equity%20Fund%20Commentary%20Q3%202026.pdf"
-        },
-        {
-          "name": "TETRA Technologies Inc",
-          "symbol": "NYSE:TTI",
-          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-TTI/",
-          "holdingSource": "https://heptagon-capital.com/storage/files/6ae49ce14ced2/Driehaus%20US%20Micro%20Cap%20Equity%20Fund%20Commentary%20Q3%202026.pdf"
         }
       ]
     }
