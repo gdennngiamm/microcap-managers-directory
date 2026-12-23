@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T14:07:35Z",
+  "updatedAt": "2026-12-23T20:07:49Z",
   "sourceTitle": "Microcap Fund Managers",
   "managers": [
     {
@@ -3635,6 +3635,33 @@
           "holdingSource": "https://www.vcm.com/assets/strategies/managercommentary/INTGY%20Micro%20Cap%20Val%20Strategy%20COM.pdf"
         }
       ]
+    },
+    {
+      "id": "acuitas-investments-acuitas-microcap-composite-us-microcap-fund-afmcx",
+      "name": "Acuitas Investments (Acuitas US Microcap Fund, AFMCX)",
+      "strategy": "US microcap fund run as a multi-manager portfolio: Acuitas researches and combines skilled microcap sub-advisers to reduce single-manager risk, benchmarked to the Russell Microcap Index; 268 equity issuers, net assets USD 108.18m, weighted average market cap USD 1,112m and median USD 769m at 30 Sep 2026 (Q3 2026 fact sheet)",
+      "latestReturn": "-5.71%",
+      "period": "Q3 2026 (3-mo)",
+      "ytd": "25.76%",
+      "oneYear": "31.15% (1-yr to 30 Sep 2026)",
+      "sinceInception": "Not published on the Q3 2026 fact sheet: the fact sheet shows 3-month through 10-year windows only, so no since-inception figure is recorded",
+      "benchmark": "Russell Microcap Index -7.20% Q3 2026 / +18.32% YTD / +25.72% 1-yr / +24.29% 3-yr / +6.56% 5-yr / +10.45% 10-yr (to 30 Sep 2026)",
+      "returnBasis": "Total return, AFMCX, before the 1% redemption fee on shares held under 60 days; gross expense ratio 1.85%, capped at 1.50% until 1 Nov 2026",
+      "returnSource": "https://acuitasfunds.com/wp-content/uploads/2026/10/Acuitas-US-Microcap-Fund-Fact-Sheet-093026-FINAL.pdf",
+      "lettersUrl": "https://acuitasfunds.com/",
+      "sourceQuality": "PRIMARY",
+      "website": "https://acuitasfunds.com/",
+      "positions": null,
+      "capScope": "Microcap",
+      "sourceRow": 121,
+      "photo": null,
+      "logoUrl": null,
+      "imageSource": null,
+      "imageStatus": "photo pending",
+      "person": "Chris Tessin (CIO), Matt Nieman and Dennis Jensen · Portfolio Management",
+      "xUrl": null,
+      "linkedinUrl": null,
+      "securities": []
     }
   ]
 }
