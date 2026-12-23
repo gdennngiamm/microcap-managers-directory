@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:09:09Z",
+  "updatedAt": "2026-12-23T14:07:35Z",
   "sourceTitle": "Microcap Fund Managers",
   "managers": [
     {
@@ -3577,6 +3577,64 @@
       "xUrl": null,
       "linkedinUrl": null,
       "securities": []
+    },
+    {
+      "id": "integrity-asset-management-integrity-micro-cap-value-equity",
+      "name": "Integrity Asset Management (Integrity Micro Cap Value Equity)",
+      "strategy": "Long-only US micro-cap value equity, 137 holdings, weighted average market cap USD 855.6m versus USD 757.6m for the Russell Microcap Value Index, benchmarked to Russell Microcap Value; composite inception 1 Feb 2011, strategy net assets USD 185.5m (Q3 2026 fact sheet)",
+      "latestReturn": "-2.78%",
+      "period": "Q3 2026 (3-mo), net of fees",
+      "ytd": "32.86%",
+      "oneYear": "37.46% net (1-yr to 30 Sep 2026)",
+      "sinceInception": "12.64% net annualized since 1 Feb 2011 composite inception (to 30 Sep 2026); 12.04% net annualized over 10 years",
+      "benchmark": "Russell Microcap Value Index -3.31% Q3 2026 / +25.99% YTD / +37.81% 1-yr / +25.59% 3-yr / +9.35% 5-yr / +11.82% 10-yr / +11.07% since 1 Feb 2011 (to 30 Sep 2026)",
+      "returnBasis": "Composite net of fees (model fee), USD; gross returns also published (Q3 -2.53%, YTD +33.86%, 1-yr +38.85%)",
+      "returnSource": "https://www.vcm.com/assets/strategies/factsheet/INTGY%20Micro%20Cap%20Val%20Strategy%20FS.pdf",
+      "lettersUrl": "https://www.vcm.com/assets/strategies/managercommentary/INTGY%20Micro%20Cap%20Val%20Strategy%20COM.pdf",
+      "sourceQuality": "PRIMARY",
+      "website": "https://www.vcm.com/",
+      "positions": "Top 5 holdings in the representative account at 30 Sep 2026: Kelly Services Cl A (KELYA) 1.23%, Titan Machinery (TITN) 1.21%, Azenta (AZTA) 1.20%, HealthStream (HSTM) 1.19%, Grid Dynamics Cl A (GDYN) 1.09% - not a complete or current portfolio",
+      "capScope": "Microcap",
+      "sourceRow": 120,
+      "photo": null,
+      "logoUrl": null,
+      "imageSource": null,
+      "imageStatus": "photo pending",
+      "person": null,
+      "xUrl": null,
+      "linkedinUrl": null,
+      "securities": [
+        {
+          "name": "Kelly Services Inc Class A",
+          "symbol": "NASDAQ:KELYA",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-KELYA/",
+          "holdingSource": "https://www.vcm.com/assets/strategies/managercommentary/INTGY%20Micro%20Cap%20Val%20Strategy%20COM.pdf"
+        },
+        {
+          "name": "Titan Machinery Inc",
+          "symbol": "NASDAQ:TITN",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-TITN/",
+          "holdingSource": "https://www.vcm.com/assets/strategies/managercommentary/INTGY%20Micro%20Cap%20Val%20Strategy%20COM.pdf"
+        },
+        {
+          "name": "Azenta Inc",
+          "symbol": "NASDAQ:AZTA",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-AZTA/",
+          "holdingSource": "https://www.vcm.com/assets/strategies/managercommentary/INTGY%20Micro%20Cap%20Val%20Strategy%20COM.pdf"
+        },
+        {
+          "name": "HealthStream Inc",
+          "symbol": "NASDAQ:HSTM",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-HSTM/",
+          "holdingSource": "https://www.vcm.com/assets/strategies/managercommentary/INTGY%20Micro%20Cap%20Val%20Strategy%20COM.pdf"
+        },
+        {
+          "name": "Grid Dynamics Holdings Inc Cl A",
+          "symbol": "NASDAQ:GDYN",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-GDYN/",
+          "holdingSource": "https://www.vcm.com/assets/strategies/managercommentary/INTGY%20Micro%20Cap%20Val%20Strategy%20COM.pdf"
+        }
+      ]
     }
   ]
 }
