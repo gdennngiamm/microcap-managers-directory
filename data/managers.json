@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T20:10:00.000Z",
+  "updatedAt": "2026-12-23T02:08:23Z",
   "sourceTitle": "Microcap Fund Managers",
   "managers": [
     {
@@ -3480,6 +3480,76 @@
         }
       ],
       "photoSource": null
+    },
+    {
+      "id": "driehaus-capital-management-driehaus-us-micro-cap-equity-fund",
+      "name": "Driehaus Capital Management (Driehaus US Micro Cap Equity Fund)",
+      "strategy": "Long-only US micro-cap growth equity, a UCITS sub-fund of Heptagon Fund ICAV sub-advised by Driehaus Capital Management; benchmark Russell MicroCap Growth TR; fund AUM USD 1,279m at 30 Sep 2026 (Q3 2026 commentary)",
+      "latestReturn": "-14.4%",
+      "period": "Q3 2026 (3-mo)",
+      "ytd": "15.0%",
+      "oneYear": "25.5% net (1-yr to 30 Sep 2026)",
+      "sinceInception": "21.6% net annualized over 7 years, fund launched 7 Dec 2016 (to 30 Sep 2026); no since-inception cumulative disclosed in the commentary",
+      "benchmark": "Russell MicroCap Growth TR -12.1% Q3 2026 / +8.5% YTD / +10.8% 1-yr / +23.1% 3-yr / +2.6% 5-yr / +10.8% 7-yr (to 30 Sep 2026)",
+      "returnBasis": "Net of fees, C USD share class (IE00BDB53K54), per the Q3 2026 fund commentary",
+      "returnSource": "https://heptagon-capital.com/storage/files/6ae49ce14ced2/Driehaus%20US%20Micro%20Cap%20Equity%20Fund%20Commentary%20Q3%202026.pdf",
+      "lettersUrl": null,
+      "sourceQuality": "PRIMARY",
+      "website": null,
+      "positions": "Holdings discussed in the Q3 2026 commentary, no weights and no full portfolio disclosed: Ultra Clean Holdings (UCTT), Amylyx Pharmaceuticals (AMLX), CareDx (CDNA), Crinetics Pharmaceuticals (CRNX), nLIGHT (LASR), Rapid7 (RPD), TETRA Technologies (TTI) - not a complete or current portfolio",
+      "capScope": "Microcap",
+      "sourceRow": 118,
+      "photo": null,
+      "logoUrl": null,
+      "imageSource": null,
+      "imageStatus": "photo pending",
+      "person": "Jeff James, Michael Buck, Prakash Vijayan · Portfolio Management",
+      "xUrl": null,
+      "linkedinUrl": null,
+      "securities": [
+        {
+          "name": "Ultra Clean Holdings Inc",
+          "symbol": "NASDAQ:UCTT",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-UCTT/",
+          "holdingSource": "https://heptagon-capital.com/storage/files/6ae49ce14ced2/Driehaus%20US%20Micro%20Cap%20Equity%20Fund%20Commentary%20Q3%202026.pdf"
+        },
+        {
+          "name": "Amylyx Pharmaceuticals Inc",
+          "symbol": "NASDAQ:AMLX",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-AMLX/",
+          "holdingSource": "https://heptagon-capital.com/storage/files/6ae49ce14ced2/Driehaus%20US%20Micro%20Cap%20Equity%20Fund%20Commentary%20Q3%202026.pdf"
+        },
+        {
+          "name": "CareDx Inc",
+          "symbol": "NASDAQ:CDNA",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-CDNA/",
+          "holdingSource": "https://heptagon-capital.com/storage/files/6ae49ce14ced2/Driehaus%20US%20Micro%20Cap%20Equity%20Fund%20Commentary%20Q3%202026.pdf"
+        },
+        {
+          "name": "Crinetics Pharmaceuticals Inc",
+          "symbol": "NASDAQ:CRNX",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-CRNX/",
+          "holdingSource": "https://heptagon-capital.com/storage/files/6ae49ce14ced2/Driehaus%20US%20Micro%20Cap%20Equity%20Fund%20Commentary%20Q3%202026.pdf"
+        },
+        {
+          "name": "nLIGHT Inc",
+          "symbol": "NASDAQ:LASR",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-LASR/",
+          "holdingSource": "https://heptagon-capital.com/storage/files/6ae49ce14ced2/Driehaus%20US%20Micro%20Cap%20Equity%20Fund%20Commentary%20Q3%202026.pdf"
+        },
+        {
+          "name": "Rapid7 Inc",
+          "symbol": "NASDAQ:RPD",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-RPD/",
+          "holdingSource": "https://heptagon-capital.com/storage/files/6ae49ce14ced2/Driehaus%20US%20Micro%20Cap%20Equity%20Fund%20Commentary%20Q3%202026.pdf"
+        },
+        {
+          "name": "TETRA Technologies Inc",
+          "symbol": "NYSE:TTI",
+          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-TTI/",
+          "holdingSource": "https://heptagon-capital.com/storage/files/6ae49ce14ced2/Driehaus%20US%20Micro%20Cap%20Equity%20Fund%20Commentary%20Q3%202026.pdf"
+        }
+      ]
     }
   ]
 }
