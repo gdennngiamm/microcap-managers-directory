@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T02:08:23Z",
+  "updatedAt": "2026-12-23T08:09:09Z",
   "sourceTitle": "Microcap Fund Managers",
   "managers": [
     {
@@ -3550,6 +3550,33 @@
           "holdingSource": "https://heptagon-capital.com/storage/files/6ae49ce14ced2/Driehaus%20US%20Micro%20Cap%20Equity%20Fund%20Commentary%20Q3%202026.pdf"
         }
       ]
+    },
+    {
+      "id": "perritt-capital-management-perritt-microcap-opportunities-fund",
+      "name": "Perritt Capital Management (Perritt MicroCap Opportunities Fund, PRCGX)",
+      "strategy": "Long-only US micro-cap fund buying companies in the bottom two deciles by market cap, USD 50-500m at initial purchase, through a nine-point balance sheet, cash flow and income statement evaluation; lead manager Michael Corbett (portfolio manager since 1996, CIO since 2014)",
+      "latestReturn": "8.41%",
+      "period": "Jan 2026 YTD (monthly series to 31 Jan 2026)",
+      "ytd": "8.41%",
+      "oneYear": "16.95% (1-yr to 31 Jan 2026)",
+      "sinceInception": "20-year annualized 6.10% to 31 Jan 2026; inception date is not stated on the performance page, so no since-inception figure is recorded",
+      "benchmark": "Russell MicroCap +5.61% YTD / +29.67% 1-yr / +13.69% 3-yr / +5.65% 5-yr; Russell 2000 +5.35% / +15.81% / +12.20% / +6.16%; Bloomberg US Micro Cap +4.31% / +17.88% / +6.80% / +1.25% (to 31 Jan 2026)",
+      "returnBasis": "Total return, PRCGX; expense ratio 1.87% (fund performance page, monthly series to 31 Jan 2026)",
+      "returnSource": "https://www.perrittcap.com/funds/microcap-opportunities-fund/performance/",
+      "lettersUrl": "https://www.perrittcap.com/literature/",
+      "sourceQuality": "PRIMARY",
+      "website": "https://www.perrittcap.com/funds/microcap-opportunities-fund/",
+      "positions": null,
+      "capScope": "Microcap",
+      "sourceRow": 119,
+      "photo": null,
+      "logoUrl": null,
+      "imageSource": null,
+      "imageStatus": "photo pending",
+      "person": "Michael Corbett · Chief Investment Officer & Portfolio Manager",
+      "xUrl": null,
+      "linkedinUrl": null,
+      "securities": []
     }
   ]
 }
