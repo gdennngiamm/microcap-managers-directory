@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T20:07:49Z",
+  "updatedAt": "2026-12-24T02:08:34Z",
   "sourceTitle": "Microcap Fund Managers",
   "managers": [
     {
@@ -3659,6 +3659,33 @@
       "imageSource": null,
       "imageStatus": "photo pending",
       "person": "Chris Tessin (CIO), Matt Nieman and Dennis Jensen · Portfolio Management",
+      "xUrl": null,
+      "linkedinUrl": null,
+      "securities": []
+    },
+    {
+      "id": "robotti-company-advisors-microcap",
+      "name": "Robotti & Company Advisors (Robotti Value Equity Composite)",
+      "strategy": "Concentrated small and mid-cap value separately managed accounts, bottom-up primary research, low turnover, constructive engaged ownership; sector exposure energy 35% and industrials 21%; top 10 holdings 55% of assets; composite USD 467m, advisor USD 1,126m (fact sheet at 31 Mar 2026)",
+      "latestReturn": "-2.09%",
+      "period": "Mar 2026 (1-mo)",
+      "ytd": "19.81%",
+      "oneYear": "49.56% net (1-yr to 31 Mar 2026)",
+      "sinceInception": "11.23% net annualized since 1 Jan 1993 inception, 3339.87% cumulative (to 31 Mar 2026)",
+      "benchmark": "Russell 2500 Value Index -4.76% MTD / +4.77% YTD / +25.43% 1-yr / +14.46% 3-yr / +7.64% 5-yr / +9.88% 10-yr / +9.19% since 1 Jan 1993 (to 31 Mar 2026); S&P 500 -4.98% / -4.33% / +17.80% / +18.32% / +12.06% / +14.16% / +10.57%",
+      "returnBasis": "Net of fees, Robotti Value Equity Composite (RVE), as of 31 Mar 2026",
+      "returnSource": "https://advisors.robotti.com/wp-content/uploads/RVE-Fact-Sheet-March-2026.pdf",
+      "lettersUrl": "https://advisors.robotti.com/handouts/",
+      "sourceQuality": "PRIMARY",
+      "website": "https://advisors.robotti.com/",
+      "positions": "No named holdings published on the fact sheet; it discloses sector exposure and that the top 10 holdings are 55% of assets, so positions is left as a disclosure summary rather than a stock list",
+      "capScope": "Small/Micro-cap",
+      "sourceRow": 122,
+      "photo": null,
+      "logoUrl": null,
+      "imageSource": null,
+      "imageStatus": "photo pending",
+      "person": "Robert Robotti · Portfolio Manager",
       "xUrl": null,
       "linkedinUrl": null,
       "securities": []
