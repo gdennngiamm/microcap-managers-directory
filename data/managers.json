@@ -3689,6 +3689,94 @@
       "xUrl": null,
       "linkedinUrl": null,
       "securities": []
+    },
+    {
+      "id": "keeley-teton-advisors-keeley-gabelli-small-cap-dividend-ksdvx",
+      "name": "Keeley Teton Advisors (Keeley Gabelli Small Cap Dividend Fund, KSDVX)",
+      "strategy": "US small cap value with a dividend screen: 60-90 stocks, small cap defined as the market cap range of the Russell 2000 Value Index at purchase, sector weights held within 5% of the benchmark, initial position 1% and maximum 5%. Managed by Keeley Teton Advisors and now distributed under the Keeley Gabelli name after Gabelli took over the fund family. https://gabelli.com/ticker/ksdvx/",
+      "latestReturn": "16.2% (2026 YTD, Class A, excludes the 4.50% sales charge)",
+      "period": "2026 YTD to 30 Sep 2026",
+      "ytd": "16.2% vs Russell 2000 17.0%",
+      "oneYear": "15.20% Class A (1 yr to 30 Sep 2026; Class I 15.43%; Russell 2000 Value 20.77%)",
+      "sinceInception": "10.49% annualized Class A since the 1 Dec 2009 inception (Class I 10.77%; Russell 2000 Value 10.56%)",
+      "benchmark": "Russell 2000 Value to 30 Sep 2026: 1-yr +20.77%, 3-yr +17.93%, 5-yr +7.80%, 10-yr +9.40%, since 1 Dec 2009 +10.56%; the calendar-year table on the factsheet tracks the plain Russell 2000 (2026 YTD +17.0%)",
+      "returnBasis": "Class A excluding the sales charge; load-adjusted returns are 1-yr 10.00%, 3-yr 15.06%, 5-yr 8.17%, 10-yr 8.48% and 10.19% since inception. Average annual returns to 30 Sep 2026, Class A: 3-yr 16.83%, 5-yr 9.17%, 10-yr 8.97%. Expense ratio 1.49% gross and 1.29% net for Class A, 1.24% and 1.04% for Class I, reimbursement in effect to 28 Feb 2027. Total net assets USD 269m.",
+      "returnSource": "https://gabelli.com/wp-content/uploads/2026/10/3Q26-Keeley-Gabelli-Small-Cap-Dividend.pdf",
+      "lettersUrl": "https://gabelli.com/ticker/ksdvx/",
+      "sourceQuality": "PRIMARY",
+      "website": "https://gabelli.com/ticker/ksdvx/",
+      "positions": "Top ten at 30 Sep 2026, together 22.2% of the portfolio: Victory Capital 2.7%, Wintrust Financial 2.6%, Mesa Laboratories 2.6%, International Seaways 2.4%, Spectrum Brands 2.1%, Timberland Bancorp 2.0%, Concentra Group 2.0%, Virtu Financial 2.0%, Outfront Media 1.9%, OR Royalties 1.9% - named holdings are not a complete or current portfolio",
+      "capScope": "Small-cap",
+      "sourceRow": 123,
+      "photo": null,
+      "logoUrl": null,
+      "imageSource": null,
+      "imageStatus": "photo pending",
+      "person": "Thomas E. Browne Jr., CFA and Brian P. Leonard, CFA · Co-Portfolio Managers",
+      "xUrl": null,
+      "linkedinUrl": null,
+      "securities": [
+        {
+          "name": "Victory Capital Holdings, Inc.",
+          "symbol": "NASDAQ:VCTR",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-VCTR/",
+          "holdingSource": "https://gabelli.com/wp-content/uploads/2026/10/3Q26-Keeley-Gabelli-Small-Cap-Dividend.pdf"
+        },
+        {
+          "name": "Wintrust Financial Corporation",
+          "symbol": "NASDAQ:WTFC",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-WTFC/",
+          "holdingSource": "https://gabelli.com/wp-content/uploads/2026/10/3Q26-Keeley-Gabelli-Small-Cap-Dividend.pdf"
+        },
+        {
+          "name": "Mesa Laboratories, Inc.",
+          "symbol": "NASDAQ:MLAB",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-MLAB/",
+          "holdingSource": "https://gabelli.com/wp-content/uploads/2026/10/3Q26-Keeley-Gabelli-Small-Cap-Dividend.pdf"
+        },
+        {
+          "name": "International Seaways, Inc.",
+          "symbol": "NYSE:INSW",
+          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-INSW/",
+          "holdingSource": "https://gabelli.com/wp-content/uploads/2026/10/3Q26-Keeley-Gabelli-Small-Cap-Dividend.pdf"
+        },
+        {
+          "name": "Spectrum Brands Holdings, Inc.",
+          "symbol": "NYSE:SPB",
+          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-SPB/",
+          "holdingSource": "https://gabelli.com/wp-content/uploads/2026/10/3Q26-Keeley-Gabelli-Small-Cap-Dividend.pdf"
+        },
+        {
+          "name": "Timberland Bancorp, Inc.",
+          "symbol": "NASDAQ:TSBK",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-TSBK/",
+          "holdingSource": "https://gabelli.com/wp-content/uploads/2026/10/3Q26-Keeley-Gabelli-Small-Cap-Dividend.pdf"
+        },
+        {
+          "name": "Concentra Group Holdings Parent, Inc.",
+          "symbol": "NYSE:CON",
+          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-CON/",
+          "holdingSource": "https://gabelli.com/wp-content/uploads/2026/10/3Q26-Keeley-Gabelli-Small-Cap-Dividend.pdf"
+        },
+        {
+          "name": "Virtu Financial, Inc.",
+          "symbol": "NYSE:VIRT",
+          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-VIRT/",
+          "holdingSource": "https://gabelli.com/wp-content/uploads/2026/10/3Q26-Keeley-Gabelli-Small-Cap-Dividend.pdf"
+        },
+        {
+          "name": "OUTFRONT Media Inc.",
+          "symbol": "NYSE:OUT",
+          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-OUT/",
+          "holdingSource": "https://gabelli.com/wp-content/uploads/2026/10/3Q26-Keeley-Gabelli-Small-Cap-Dividend.pdf"
+        },
+        {
+          "name": "OR Royalties Inc.",
+          "symbol": "NYSE:OR",
+          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-OR/",
+          "holdingSource": "https://gabelli.com/wp-content/uploads/2026/10/3Q26-Keeley-Gabelli-Small-Cap-Dividend.pdf"
+        }
+      ]
     }
   ]
 }
