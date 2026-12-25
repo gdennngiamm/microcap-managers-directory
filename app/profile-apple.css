@@ -43,7 +43,7 @@
 .atlas-directory .profile .links a:hover{background:var(--p-card-2);color:var(--p-ink);text-decoration:none}
 
 /* cards */
-.atlas-directory .profile .profile-grid{grid-template-columns:1.15fr 1fr;gap:12px;margin-top:22px}
+.atlas-directory .profile .profile-grid{grid-template-columns:1.15fr 1fr;gap:12px;margin-top:22px;align-items:start}
 .atlas-directory .profile section{
   background:var(--p-card);border:0;border-radius:16px;padding:18px 20px;margin-top:12px;
 }
@@ -140,3 +140,4 @@ body .modal-shade .profile a{color:var(--p-body)}
   .atlas-directory .profile .market-choice select{width:100%;min-width:0}
   .atlas-directory .profile section{padding:16px}
 }
+
