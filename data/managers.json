@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T02:08:34Z",
+  "updatedAt": "2026-12-25T14:22:00Z",
   "sourceTitle": "Microcap Fund Managers",
   "managers": [
     {
@@ -3865,6 +3865,36 @@
           "holdingSource": "https://www.chartwellip.com/-/media/rj/affiliate-sites/chartwellip/files/factsheets/small_cap_value_strategy_factsheet.pdf"
         }
       ]
+    },
+    {
+      "id": "midas-asset-miso-small-mid-cap-equity",
+      "name": "Midas Asset Management (미소중소형주 증권자투자신탁, Miso Small-Mid Cap Equity Fund)",
+      "strategy": "Korean small and mid-cap equity, benchmarked to KOSPI Mid Cap 75% + KOSPI Small Cap 25% and run since 17 Jun 2014. Figures come from the fund's 투자설명서 filed with DART, not a marketing factsheet.",
+      "latestReturn": "118.08% annualised (1 year to 16 Jun 2026)",
+      "period": "Annualised to 16 Jun 2026, class A (수수료선취-오프라인형)",
+      "ytd": null,
+      "oneYear": "118.08% annualised against 33.18% for KOSPI Mid 75% + Small 25%",
+      "sinceInception": "14.84% annualised since the 17 Jun 2014 inception, against 5.98% for the benchmark",
+      "benchmark": "KOSPI중형주 75% + KOSPI소형주 25% to 16 Jun 2026: 1-yr 33.18%, 2-yr 18.85%, 3-yr 14.84%, 5-yr 3.79%, since inception 5.98%",
+      "returnBasis": "Annualised, net of the fund's total expense ratio and before tax, class A. 2-yr 51.39%, 3-yr 28.62%, 5-yr 13.87%. Weekly-return volatility 29.83% / 26.11% / 23.93% / 22.08% / 22.34% over the same periods. A 성과운용보수 (performance fee) sits on top of the expense ratio and is not in these numbers. Read the 118.08% next to the record behind it: a 33.18% benchmark, a 책임운용역 with 3 years 2 months of experience, and 1,954억원 across 5 funds. It is a strong year, not a long record.",
+      "returnSource": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260623000340",
+      "lettersUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260623000340",
+      "sourceQuality": "PRIMARY (DART regulatory filing, 투자설명서 filed 23 Jun 2026)",
+      "website": null,
+      "positions": null,
+      "capScope": "Small-cap",
+      "mandateClass": "Small-cap fund",
+      "sourceRow": "DART 투자설명서 2026-06-23, 마이다스미소중소형주증권자투자신탁(주식)",
+      "person": "서준현 (Seo Jun-hyun), 책임운용역",
+      "photo": null,
+      "logoUrl": null,
+      "imageSource": null,
+      "imageStatus": "missing",
+      "xUrl": null,
+      "linkedinUrl": null,
+      "securities": [],
+      "photoSource": null
     }
   ]
 }
+
