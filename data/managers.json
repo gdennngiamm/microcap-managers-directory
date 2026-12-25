@@ -3777,6 +3777,94 @@
           "holdingSource": "https://gabelli.com/wp-content/uploads/2026/10/3Q26-Keeley-Gabelli-Small-Cap-Dividend.pdf"
         }
       ]
+    },
+    {
+      "id": "chartwell-investment-partners-small-cap-value-strategy",
+      "name": "Chartwell Investment Partners (Small Cap Value Strategy)",
+      "strategy": "US small cap value: 70-90 holdings chosen on value, quality and potential for fundamental improvement, active share 90.9% and annualized turnover 48.4%, benchmarked to the Russell 2000 Value Index. Chartwell Investment Partners sits inside the Carillon and Raymond James group. https://www.chartwellip.com/strategies/value-equity-strategies/small-cap-value-strategy",
+      "latestReturn": "16.64% net (2026 YTD)",
+      "period": "2026 YTD to 30 Sep 2026",
+      "ytd": "16.64% net (gross 17.42%; Russell 2000 Value 16.96%)",
+      "oneYear": "19.88% net (gross 20.95%; Russell 2000 Value 20.77%)",
+      "sinceInception": "9.09% annualized net since the 1 Jan 1999 inception (gross 10.15%; Russell 2000 Value 9.08%)",
+      "benchmark": "Russell 2000 Value to 30 Sep 2026: QTR -4.91%, YTD +16.96%, 1-yr +20.77%, 3-yr +17.93%, 5-yr +7.80%, 10-yr +9.40%, since 1 Jan 1999 +9.08%",
+      "returnBasis": "Net returns apply the highest institutional fee, 0.90% a year on the first USD 20m and 0.80% after. Q3 -6.28% net against -4.91% for the index; 3-yr 14.11% net against 17.93%, 5-yr 7.36% against 7.80%, 10-yr 7.84% against 9.40%. Calendar years, net against the index: 2025 +0.2% vs +12.6%, 2024 +12.0% vs +8.1%, 2023 +12.9% vs +14.7%, 2022 -9.4% vs -14.5%, 2021 +24.7% vs +28.3%, 2020 -5.4% vs +4.6%, 2019 +24.4% vs +22.4%, 2018 -12.5% vs -12.9%, 2017 +9.0% vs +7.8%, 2016 +29.0% vs +31.7%. Product assets USD 728m, firm assets USD 10.8bn, 76 holdings, median market cap USD 3.8bn against USD 0.9bn for the index, weighted USD 4.3bn against 3.3bn; five-year alpha 1.27 and beta 0.90.",
+      "returnSource": "https://www.chartwellip.com/-/media/rj/affiliate-sites/chartwellip/files/factsheets/small_cap_value_strategy_factsheet.pdf",
+      "lettersUrl": "https://www.chartwellip.com/strategies/value-equity-strategies/small-cap-value-strategy",
+      "sourceQuality": "PRIMARY",
+      "website": "https://www.chartwellip.com",
+      "positions": "Top ten at 30 Sep 2026, together 19.19%: Bruker 2.74%, Azenta 2.06%, Valvoline 1.90%, Rogers 1.89%, Selective Insurance 1.81%, Nomad Foods 1.80%, Quaker Chemical 1.79%, ONE Gas 1.77%, Cohen & Steers 1.77%, Avient 1.65%, with cash 2.07% - named holdings are not a complete or current portfolio",
+      "capScope": "Small-cap",
+      "sourceRow": 124,
+      "photo": null,
+      "logoUrl": null,
+      "imageSource": null,
+      "imageStatus": "photo pending",
+      "person": "T. Ryan Harkins, CFA and Reid T. Halloran · Portfolio Managers",
+      "xUrl": null,
+      "linkedinUrl": null,
+      "securities": [
+        {
+          "name": "Bruker Corporation",
+          "symbol": "NASDAQ:BRKR",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-BRKR/",
+          "holdingSource": "https://www.chartwellip.com/-/media/rj/affiliate-sites/chartwellip/files/factsheets/small_cap_value_strategy_factsheet.pdf"
+        },
+        {
+          "name": "Azenta, Inc.",
+          "symbol": "NASDAQ:AZTA",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-AZTA/",
+          "holdingSource": "https://www.chartwellip.com/-/media/rj/affiliate-sites/chartwellip/files/factsheets/small_cap_value_strategy_factsheet.pdf"
+        },
+        {
+          "name": "Valvoline Inc.",
+          "symbol": "NYSE:VVV",
+          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-VVV/",
+          "holdingSource": "https://www.chartwellip.com/-/media/rj/affiliate-sites/chartwellip/files/factsheets/small_cap_value_strategy_factsheet.pdf"
+        },
+        {
+          "name": "Rogers Corporation",
+          "symbol": "NYSE:ROG",
+          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-ROG/",
+          "holdingSource": "https://www.chartwellip.com/-/media/rj/affiliate-sites/chartwellip/files/factsheets/small_cap_value_strategy_factsheet.pdf"
+        },
+        {
+          "name": "Selective Insurance Group, Inc.",
+          "symbol": "NASDAQ:SIGI",
+          "sourceUrl": "https://www.tradingview.com/symbols/NASDAQ-SIGI/",
+          "holdingSource": "https://www.chartwellip.com/-/media/rj/affiliate-sites/chartwellip/files/factsheets/small_cap_value_strategy_factsheet.pdf"
+        },
+        {
+          "name": "Nomad Foods Limited",
+          "symbol": "NYSE:NOMD",
+          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-NOMD/",
+          "holdingSource": "https://www.chartwellip.com/-/media/rj/affiliate-sites/chartwellip/files/factsheets/small_cap_value_strategy_factsheet.pdf"
+        },
+        {
+          "name": "Quaker Chemical Corporation (Quaker Houghton)",
+          "symbol": "NYSE:KWR",
+          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-KWR/",
+          "holdingSource": "https://www.chartwellip.com/-/media/rj/affiliate-sites/chartwellip/files/factsheets/small_cap_value_strategy_factsheet.pdf"
+        },
+        {
+          "name": "ONE Gas, Inc.",
+          "symbol": "NYSE:OGS",
+          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-OGS/",
+          "holdingSource": "https://www.chartwellip.com/-/media/rj/affiliate-sites/chartwellip/files/factsheets/small_cap_value_strategy_factsheet.pdf"
+        },
+        {
+          "name": "Cohen & Steers, Inc.",
+          "symbol": "NYSE:CNS",
+          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-CNS/",
+          "holdingSource": "https://www.chartwellip.com/-/media/rj/affiliate-sites/chartwellip/files/factsheets/small_cap_value_strategy_factsheet.pdf"
+        },
+        {
+          "name": "Avient Corporation",
+          "symbol": "NYSE:AVNT",
+          "sourceUrl": "https://www.tradingview.com/symbols/NYSE-AVNT/",
+          "holdingSource": "https://www.chartwellip.com/-/media/rj/affiliate-sites/chartwellip/files/factsheets/small_cap_value_strategy_factsheet.pdf"
+        }
+      ]
     }
   ]
 }
