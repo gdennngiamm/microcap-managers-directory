@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:15:00Z",
+  "updatedAt": "2026-12-26T14:15:00Z",
   "sourceTitle": "Microcap Fund Managers",
   "managers": [
     {
@@ -3953,8 +3953,36 @@
       "linkedinUrl": null,
       "securities": [],
       "photoSource": null
+    },
+    {
+      "id": "sparx-asset-management-premium-japan-ultra-small",
+      "name": "SPARX Asset Management (スパークス・プレミアム・日本超小型株式ファンド, SPARX Premium Japan Ultra-Small Cap Fund, 愛称 価値発掘)",
+      "strategy": "Japanese ultra-small-cap equity, bottom-up. The fund invests through スパークス・日本株・マイクロ・キャップ・マザーファンド in stocks that sit in the bottom 2% of the Japanese listed market by market capitalisation (SPARX's own definition: 超小型株, 2,341 names and about 28兆円 of the market at the end of July 2026), on the argument that the segment is where the most undervalued names sit. No tracking of the index; the firm has researched small and mid caps since 1989. At 30 Nov 2026 the portfolio was 95.1% equities, split 35.5% プライム / 46.7% スタンダード / 12.8% グロース, with 機械 15.2%, 卸売業 11.9%, サービス業 11.9%, 情報・通信業 9.8% and 不動産業 7.1% as the largest sectors. Fees: 信託報酬 1.914% a year including tax (委託会社 0.90%, 販売会社 0.80%, 受託会社 0.04%), plus a 実績報酬 of 11% of the amount by which the 基準価額 exceeds the high-water mark (32,914円 at 30 Nov 2026), and 信託財産留保額 0.5% on redemption.",
+      "latestReturn": "-5.7% (1 month to 30 Nov 2026)",
+      "period": "Month to 30 Nov 2026",
+      "ytd": null,
+      "oneYear": "+2.7% against +12.4% for the reference index, year to 30 Nov 2026",
+      "sinceInception": "+266.4% since the 30 Sep 2015 inception, against +275.6% for the reference index (not a benchmark)",
+      "benchmark": "None. The fund states plainly that it has no benchmark (当ファンドにベンチマークはありません) and does not intend to track the index it is measured against, MSCI Japan Micro Cap (配当込み), which at 30 Nov 2026 returned -4.1% over 1 month, -8.7% over 3 months, -1.2% over 6 months, +12.4% over 1 year, +61.5% over 3 years and +275.6% since the fund's inception.",
+      "benchmarkMix": null,
+      "returnBasis": "Net of 信託報酬 and the 実績報酬, before tax, per 10,000 units. 3 months -9.6% against -8.7% for the reference index, 6 months -3.1% against -1.2%, 3 years +27.9% against +61.5%. 基準価額 31,080円 and 純資産総額 100.4億円 at 30 Nov 2026. Distributions 300円 a unit at each of the last five period ends (設定来累計 3,760円).",
+      "returnSource": "https://www.sparx.co.jp/mutual/prm_202611.pdf",
+      "lettersUrl": "https://www.sparx.co.jp/mutual/prm_202611.pdf",
+      "sourceQuality": "PRIMARY (manager's own monthly report for 30 Nov 2026, cross-read against the fund's 第22期 運用報告書（全体版） for the period ended 22 Jul 2026, a different document class: 基準価額 32,849円, 純資産総額 10,770百万円, distribution 300円, 株式 95.7%, and the same statement that the fund has no benchmark)",
+      "website": "https://www.sparx.co.jp/mutual/prm.html",
+      "positions": null,
+      "capScope": "Micro-cap",
+      "mandateClass": "Micro-cap fund",
+      "sourceRow": 128,
+      "person": null,
+      "photo": null,
+      "logoUrl": null,
+      "imageSource": null,
+      "imageStatus": "missing",
+      "xUrl": null,
+      "linkedinUrl": null,
+      "securities": [],
+      "photoSource": null
     }
   ]
 }
-
-
