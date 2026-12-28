@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:20:00Z",
+  "updatedAt": "2026-12-28T08:28:00Z",
   "sourceTitle": "Microcap Fund Managers",
   "managers": [
     {
@@ -4181,6 +4181,7 @@
       "sourceQuality": "PRIMARY",
       "website": "https://www.lordabbett.com",
       "positions": "81 holdings; weighted average market cap $5.1B; P/E 40.0x. Top ten: Cardinal Infrastructure Group 3.1%, Cogent Biosciences 3.0%, Aehr Test Systems 2.8%, CECO Environmental 2.6%, TeraWulf 2.4%, Adaptive Biotechnologies 2.3%, Mercury Systems 2.1%, Navan 2.0%, Bel Fuse 2.0%, Enliven Therapeutics 2.0%.",
+      "portfolioStats": "Weighted avg market cap $5.1B · P/E 40.0x (30 Jun 2026)",
       "capScope": "Broader/unclear",
       "mandateClass": "Micro-cap fund",
       "sourceRow": 135,
