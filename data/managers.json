@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T08:20:00Z",
+  "updatedAt": "2026-12-29T14:30:00Z",
   "sourceTitle": "Microcap Fund Managers",
   "managers": [
     {
@@ -4287,7 +4287,37 @@
       "linkedinUrl": null,
       "securities": [],
       "photoSource": null
+    },
+    {
+      "id": "fidelity-japan-small-cap-fund",
+      "name": "Fidelity Investments Japan (フィデリティ・日本小型株・ファンド, Fidelity Japan Small Cap Fund)",
+      "strategy": "Japanese small-cap equity fund run by FIL Investments (Japan) on a bottom-up basis, launched 1 Apr 1998 and benchmarked to the Russell/Nomura Mid-Small Cap Index (dividends included). The report states the main investment target is 小型株 (small-cap stocks), selecting relatively small high-growth companies and buying where the price looks fair against earnings growth; equity is held above 65% of assets in principle and the fund invests through a mother-fund structure. Allocation at 30 Oct 2026: 97.8% equities, 2.2% cash; 77 holdings; by market Prime 93.5%, Standard 4.3%, Growth 2.2% of invested assets; largest sectors electrical equipment 10.7%, information and communication 7.5%, retail 7.4%, chemicals 7.2%, banking 6.4%.",
+      "latestReturn": "-2.88%",
+      "period": "Nov 2026 (1-mo, to 30 Nov 2026)",
+      "ytd": null,
+      "oneYear": "+9.18% (1 year to 30 Nov 2026)",
+      "sinceInception": "+585.08% cumulative since the 1 Apr 1998 inception (to 30 Nov 2026), distributions reinvested; no distribution has ever been paid (設定来累計 0円)",
+      "benchmark": "Russell/Nomura Mid-Small Cap Index (incl. dividends): -3.01% 1-mo, -7.76% 3-mo, -3.99% 6-mo, +17.13% 1-year, +73.11% 3-year, +982.16% since inception (to 30 Nov 2026). The index history is spliced and the report says the series are joined continuously: TOPIX Second Section (incl. dividends) from inception to Aug 2003, Russell/Nomura Small Cap Sep 2003 to Feb 2009, Russell/Nomura Mid-Small Cap from Mar 2009.",
+      "benchmarkMix": null,
+      "returnBasis": "Net of fees, distributions reinvested (fund's own monthly report)",
+      "returnSource": "https://www.fidelityinternational.com/legal/documents/JP-ja/mr.JP-ja.JP.F-217002.1126.pdf",
+      "lettersUrl": "https://www.fidelityinternational.com/legal/documents/JP-ja/mr.JP-ja.JP.F-217002.1126.pdf",
+      "sourceQuality": "PRIMARY",
+      "website": "https://www.fidelity.co.jp/",
+      "positions": "Suzuki (輸送用機器) 2.4%, Otsuka Holdings (医薬品) 2.4%, T&D Holdings (保険業) 2.3%, Osaka Soda (化学) 2.3%, Saizeriya (小売業) 2.2%, Fukuoka Financial Group (銀行業) 2.2%, 77 Bank (銀行業) 2.1%, Koei Tecmo Holdings (情報・通信業) 2.1%, MISUMI Group (卸売業) 2.0%, Renesas Electronics (電気機器) 2.0% - top ten, 21.9% of net assets at 30 Oct 2026 (the report's holdings table is a month behind its NAV date); not a complete or current portfolio",
+      "portfolioStats": "Net assets JPY 36.19bn (361.9億円) · NAV JPY 68,508 per 10,000 units · 77 holdings · 97.8% equity (NAV and returns 30 Nov 2026; holdings and allocation 30 Oct 2026) · trust fee 1.793%/yr incl. tax (1.63% ex-tax), other costs capped at 0.10%/yr",
+      "capScope": "Small-cap",
+      "mandateClass": null,
+      "sourceRow": 139,
+      "person": null,
+      "photo": null,
+      "logoUrl": null,
+      "imageSource": null,
+      "imageStatus": "none (no logo fetched)",
+      "xUrl": null,
+      "linkedinUrl": null,
+      "securities": [],
+      "photoSource": null
     }
   ]
 }
-
