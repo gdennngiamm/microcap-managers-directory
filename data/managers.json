@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T20:30:00Z",
+  "updatedAt": "2026-12-29T20:35:00Z",
   "sourceTitle": "Microcap Fund Managers",
   "managers": [
     {
@@ -4321,7 +4321,7 @@
     },
     {
       "id": "ranger-investment-management-micro-cap-growth",
-      "name": "Ranger Investment Management (RIM Micro Cap Growth Strategy)",
+      "name": "Ranger Investment Management (RIM Micro Cap Composite)",
       "strategy": "U.S. micro-cap growth composite run by Ranger Investment Management, a boutique owner-operated firm in Dallas founded in 2002 with 16 employees, 10 partners and USD 1.4bn total assets (discretionary 1.1bn, non-discretionary 0.3bn). The strategy invests long-only in growth-oriented domestic equities, concentrated at 49 holdings with 93% active share, launched 1 Aug 2014 and benchmarked to the Russell Microcap Growth Index. Largest industry weights against the benchmark at 30 Sep 2026: health care 30.9% vs 39.7%, industrials 17.9% vs 15.6%, technology 14.4% vs 15.0%. Cap-scope note: despite the name and the microcap benchmark, the disclosed weighted average market cap is USD 2.2bn and the median USD 1.5bn, so the tag here follows the holdings rather than the mandate and the drift is named rather than smoothed over.",
       "latestReturn": "-0.5% gross, -0.6% net",
       "period": "Sep 2026 (1-mo, to 30 Sep 2026)",
