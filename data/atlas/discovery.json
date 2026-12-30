@@ -1059,7 +1059,13 @@
     "returnsStatus": "sourced",
     "imageUrl": "https://www.heartlandadvisors.com/media/Insights/Wheres-Will-Graphics/Web-Graphic.png",
     "imageSource": "https://www.heartlandadvisors.com/",
-    "imageStatus": "pending"
+    "imageStatus": "pending",
+    "promotedTo": {
+      "name": "Heartland Advisors (Heartland Value Fund, HRTVX investor class / HNTVX institutional)",
+      "id": "heartland-advisors-value-fund-hrtvx",
+      "row": 142,
+      "on": "2026-12-30"
+    }
   },
   {
     "id": "integrity-asset-management-integrity-micro-cap-value-equity-composite",
