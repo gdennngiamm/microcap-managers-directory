@@ -1159,7 +1159,13 @@
     "returnsStatus": "sourced",
     "logoUrl": "https://www.kennedycapital.com/media/logo.png",
     "imageSource": "https://www.kennedycapital.com/",
-    "imageStatus": "pending"
+    "imageStatus": "pending",
+    "promotedTo": {
+      "name": "Kennedy Capital Management (Micro Cap Composite)",
+      "id": "kennedy-capital-management-micro-cap-composite",
+      "row": 144,
+      "on": "2026-12-31"
+    }
   },
   {
     "id": "kennedy-capital-management-micro-cap-strategy",
@@ -1182,7 +1188,13 @@
     "returnsStatus": "sourced",
     "logoUrl": "https://www.kennedycapital.com/media/logo.png",
     "imageSource": "https://www.kennedycapital.com/",
-    "imageStatus": "pending"
+    "imageStatus": "pending",
+    "promotedTo": {
+      "name": "Kennedy Capital Management (Micro Cap Composite)",
+      "id": "kennedy-capital-management-micro-cap-composite",
+      "row": 144,
+      "on": "2026-12-31"
+    }
   },
   {
     "id": "kernow-asset-management-kernow-strategy-cg-kernow-equity-navigator",
