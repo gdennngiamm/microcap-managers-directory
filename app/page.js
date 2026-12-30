@@ -11,6 +11,6 @@ const asManager=(d,i)=>({id:d.id,name:d.manager,strategy:[d.fund,d.style].filter
 export default function Page(){
   const managers=snapshot.managers.map(m=>{const e=enrichment.records[m.id];return e?{...m,...(e.xUrl?{xUrl:e.xUrl}:{}),researchTags:{baseCountry:e.baseCountry||null,styles:e.styles||[],sources:e.sources,reviewedAt:enrichment.reviewedAt,note:e.note}}:m});
   const known=new Set(snapshot.managers.map(m=>m.id)),names=new Set(snapshot.managers.map(m=>m.name.toLowerCase()));
-  const extra=discoveries.filter(d=>!excl.has(d.manager)&&!known.has(d.id)&&!names.has((d.manager||'').toLowerCase())).map(asManager);
+  const extra=discoveries.filter(d=>!d.promotedTo&&!excl.has(d.manager)&&!known.has(d.id)&&!names.has((d.manager||'').toLowerCase())).map(asManager);
   return <Directory data={{...snapshot,managers:[...managers,...extra]}}/>;
 }
