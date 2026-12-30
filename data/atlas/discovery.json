@@ -66,7 +66,13 @@
     "returnsStatus": "sourced",
     "logoUrl": "https://acuitasinvestments.com/wp-content/uploads/2020/01/cropped-logonew-1_17bc04adb60d54339a5954242af85be0-1.png",
     "imageSource": "https://acuitasinvestments.com/",
-    "imageStatus": "pending"
+    "imageStatus": "pending",
+    "promotedTo": {
+      "name": "Acuitas Investments (Acuitas US Microcap Fund, AFMCX)",
+      "id": "acuitas-investments-acuitas-microcap-composite-us-microcap-fund-afmcx",
+      "row": 121,
+      "on": "2026-12-24"
+    }
   },
   {
     "id": "allianz-global-investors-allianz-european-micro-cap-it-eur",
@@ -311,7 +317,13 @@
     "returnsStatus": "sourced",
     "logoUrl": "https://bridgewayfunds.com/wp-content/themes/foundation/assets/images/bridgeway_funds_logo.svg",
     "imageSource": "https://bridgewayfunds.com/",
-    "imageStatus": "pending"
+    "imageStatus": "pending",
+    "promotedTo": {
+      "name": "Bridgeway Ultra-Small Company Market (BUSM ETF)",
+      "id": "bridgeway-ultra-small-company-market-busm-etf-formerly-brsix-mutual-fund",
+      "row": 116,
+      "on": null
+    }
   },
   {
     "id": "buffalo-funds-buffalo-small-cap-growth-fund-bufsx-buisx",
@@ -542,7 +554,13 @@
     "returnsStatus": "sourced",
     "logoUrl": "https://www.confluenceinvestment.com/wp-content/uploads/logo.png",
     "imageSource": "https://www.confluenceinvestment.com/",
-    "imageStatus": "pending"
+    "imageStatus": "pending",
+    "promotedTo": {
+      "name": "Confluence Investment Management (Small Cap Value)",
+      "id": "confluence-investment-management-small-cap-value",
+      "row": 107,
+      "on": null
+    }
   },
   {
     "id": "cs-mckee-micro-cap-value-plus",
@@ -565,7 +583,13 @@
     "returnsStatus": "sourced",
     "logoUrl": "https://www.csmckee.com/wp-content/uploads/2025/04/CSMcKee_logo_transparent-web-e1745522078651.png",
     "imageSource": "https://www.csmckee.com/",
-    "imageStatus": "pending"
+    "imageStatus": "pending",
+    "promotedTo": {
+      "name": "CS McKee (Micro Cap Value Plus)",
+      "id": "cs-mckee-micro-cap-value-plus",
+      "row": 108,
+      "on": null
+    }
   },
   {
     "id": "cyan-investment-management-cyan-c3g-fund",
@@ -745,7 +769,13 @@
     "returnsStatus": "sourced",
     "logoUrl": "https://www.essexinvest.com/wp-content/themes/essex/assets/images/logo.png",
     "imageSource": "https://www.essexinvest.com/",
-    "imageStatus": "pending"
+    "imageStatus": "pending",
+    "promotedTo": {
+      "name": "Essex Investment Management (Essex Micro Cap Growth)",
+      "id": "essex-investment-management-essex-micro-cap-growth",
+      "row": 109,
+      "on": null
+    }
   },
   {
     "id": "ewing-morris-and-co-investment-partners",
@@ -1859,7 +1889,13 @@
       "source": "https://www.perrittcap.com/funds/microcap-opportunities-fund/performance/"
     },
     "returnsStatus": "sourced",
-    "imageStatus": "pending"
+    "imageStatus": "pending",
+    "promotedTo": {
+      "name": "Perritt Capital Management (Perritt MicroCap Opportunities Fund, PRCGX)",
+      "id": "perritt-capital-management-perritt-microcap-opportunities-fund-prcgx",
+      "row": 119,
+      "on": "2026-12-23"
+    }
   },
   {
     "id": "pgim-quantitative-solutions-international-micro-cap-equity-composite",
@@ -2016,7 +2052,13 @@
     "returnsStatus": "sourced",
     "logoUrl": "https://rangerinvestments.com/uploads/icons/20-logo.svg",
     "imageSource": "https://rangerinvestments.com/",
-    "imageStatus": "pending"
+    "imageStatus": "pending",
+    "promotedTo": {
+      "name": "Ranger Investment Management (RIM Micro Cap Composite)",
+      "id": "ranger-investment-management-micro-cap-growth",
+      "row": 140,
+      "on": "2026-12-30"
+    }
   },
   {
     "id": "rice-hall-james-and-associates-micro-cap-portfolio-rhjsx",
@@ -2296,7 +2338,13 @@
     "returnsStatus": "sourced",
     "logoUrl": "https://spheria.com.au/wp-content/uploads/2021/06/Spheria-.svg",
     "imageSource": "https://spheria.com.au/",
-    "imageStatus": "pending"
+    "imageStatus": "pending",
+    "promotedTo": {
+      "name": "Spheria Asset Management (Australian Microcap Fund)",
+      "id": "spheria-asset-management-australian-microcap-fund",
+      "row": 75,
+      "on": null
+    }
   },
   {
     "id": "stone-sentinel-capital",
@@ -2410,7 +2458,13 @@
     "returnsStatus": "sourced",
     "logoUrl": "https://www.teviotpartners.com/wp-content/uploads/2017/06/teviot-partners.png",
     "imageSource": "https://www.teviotpartners.com/",
-    "imageStatus": "pending"
+    "imageStatus": "pending",
+    "promotedTo": {
+      "name": "Teviot Partners (VT Teviot UK Smaller Companies Fund)",
+      "id": "teviot-partners-vt-teviot-uk-smaller-companies-fund",
+      "row": 80,
+      "on": null
+    }
   },
   {
     "id": "third-avenue-management-third-avenue-small-cap-value-fund-tascx",
