@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:30:00Z",
+  "updatedAt": "2026-12-30T20:20:00Z",
   "sourceTitle": "Microcap Fund Managers",
   "managers": [
     {
@@ -4452,6 +4452,37 @@
         "route": "EDINET 有価証券報告書",
         "note": "Figures came from the manager's own monthly report. The EDINET filing-class check has not been attempted; if EDINET holds nothing for this fund, that absence is to be recorded on the record rather than replaced by the monthly report."
       }
+    },
+    {
+      "id": "kennedy-capital-management-micro-cap-composite",
+      "name": "Kennedy Capital Management (Micro Cap Composite)",
+      "strategy": "US micro-cap growth-and-value composite run by Kennedy Capital Management (St. Louis) and benchmarked to the Russell Microcap Index, inception 1 Jun 2004. The firm's stated thesis is that small-cap inefficiencies are amplified inside micro caps, so the opportunity is companies improving their business model, outgrowing peers or simply overlooked. At 30 Sep 2026 the composite held 184 positions (guideline range 100-250, typical position under 5%) across 13 accounts, with 3.9% cash; sector weights against the index: health care 27.9% (27.9%), industrials 23.0% (12.7%), financials 16.5% (24.9%), information technology 12.1% (11.7%), energy 3.8% (4.3%), materials 2.9% (3.5%), communication services 2.6% (3.1%), real estate 2.6% (2.3%), consumer discretionary 2.6% (7.0%), consumer staples 1.5% (1.8%), utilities 0.7% (0.9%). Weighted average market cap USD 1,282.6m against the index's 905.2m, weighted median 1,036.1m against 754.7m - the strategy sits above the index on cap size, which is worth knowing before reading it as pure micro.",
+      "latestReturn": "-9.2% (net of fees, 1 quarter to 30 Sep 2026)",
+      "period": "Q3 2026 (quarter to 30 Sep 2026)",
+      "ytd": "+20.0% net / +20.8% gross (2026 YTD to 30 Sep 2026)",
+      "oneYear": "+26.7% net / +27.8% gross (1 year annualised to 30 Sep 2026)",
+      "sinceInception": null,
+      "benchmark": "Russell Microcap Index: -7.2% 1 quarter, +25.7% 1 year, +24.3% 3 years, +6.6% 5 years, +10.4% 10 years (annualised to 30 Sep 2026); calendar years 2025 +23.0%, 2024 +13.7%, 2023 +9.3%, 2022 -22.0%, 2021 +19.3%, 2020 +21.0%, 2019 +22.4%, 2018 -13.1%, 2017 +13.2%, 2016 +20.4%; 2026 YTD +18.3%",
+      "benchmarkMix": null,
+      "returnBasis": "Gross and net of fees as labelled on the fact sheet; composite returns, not a fund NAV, with the firm claiming GIPS compliance",
+      "returnSource": "https://www.kennedycapital.com/media/KCM-Micro-Cap-Factsheet.pdf",
+      "lettersUrl": "https://www.kennedycapital.com/micro-cap/",
+      "sourceQuality": "PRIMARY",
+      "website": "https://www.kennedycapital.com/",
+      "positions": "Healthcare Services Group 1.4%, OceanFirst Financial 1.4%, Solaris Energy Infrastructure 1.4%, Neogen 1.4%, Penguin Solutions 1.3%, Northeast Bank 1.2%, Nurix Therapeutics 1.1%, Graham Corp 1.1%, Castle Biosciences 1.1%, Metropolitan Bank Holding 1.0% - top ten of 184 positions at 30 Sep 2026, percentages of assets; not a complete or current portfolio",
+      "portfolioStats": "Strategy assets USD 794.1m · 13 accounts · 184 positions (range 100-250) · 3-year average turnover 55% · cash 3.9% · forecast P/E (FY2) 19.9x vs index 81.7x · price/book 2.7x vs 2.6x · price/sales 2.6x vs 2.9x · dividend yield 0.8% vs 1.2% · LT debt/total capital 27.7% vs 25.8% · 3-year standard deviation 19.41%, tracking error 7.40%, up capture 92.67, down capture 83.21, alpha 5.75%, beta 0.84 · portfolio manager Sean McMahon, assistant portfolio managers Anna Bunn, Ph.D.",
+      "capScope": "Microcap",
+      "mandateClass": null,
+      "sourceRow": 144,
+      "person": "Sean McMahon (portfolio manager)",
+      "photo": null,
+      "logoUrl": null,
+      "imageSource": null,
+      "imageStatus": "none (no logo fetched)",
+      "xUrl": null,
+      "linkedinUrl": null,
+      "securities": [],
+      "photoSource": null
     }
   ]
 }
