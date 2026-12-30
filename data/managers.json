@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:20:00Z",
+  "updatedAt": "2026-12-30T14:30:00Z",
   "sourceTitle": "Microcap Fund Managers",
   "managers": [
     {
@@ -4364,7 +4364,7 @@
       "returnBasis": "Net of fees, distributions reinvested (the fund's own monthly report, 分配金再投資基準価額 basis)",
       "returnSource": "https://www.sbiokasan-am.co.jp/data/fund_pdf/monthly/m552375_20261130.pdf",
       "lettersUrl": "https://www.sbiokasan-am.co.jp/data/fund_pdf/monthly/m552375_20261130.pdf",
-      "sourceQuality": "PRIMARY",
+      "sourceQuality": "PRIMARY - monthly report only, NOT a filing class; EDINET 有価証券報告書 check pending (main's call, 30 Dec 2026)",
       "website": "https://www.sbiokasan-am.co.jp/fund/552375/",
       "positions": "ハピネット (Happinet) 5.0%, 西華産業 (Seika) 4.4%, オンコリスバイオファーマ (Oncolys BioPharma) 4.0%, アズビル (Azbil) 3.8%, アイカ工業 (Aica Kogyo) 3.7%, 東海カーボン (Tokai Carbon) 3.6%, リンテック (Lintec) 3.4%, 栗本鐵工所 (Kurimoto) 3.4%, 大栄環境 (Daiei Kankyo) 3.3%, マックス (Max) 3.3% - top ten at 30 Nov 2026, percentages of net assets through the mother fund; not a complete or current portfolio",
       "portfolioStats": "Net assets JPY 1.14bn (11.4億円) · NAV JPY 51,702 per 10,000 units · 43 holdings · 94.7% equity (all figures 30 Nov 2026) · trust fee 0.935%/yr incl. tax (0.85% ex-tax) · set up 10 Mar 2014, matures 4 Mar 2047, two fiscal year-ends a year (4 Mar and 4 Sep) · latest published NAV JPY 53,080 and net assets JPY 1,164m on the manager's page as of 29 Dec 2026",
@@ -4379,7 +4379,12 @@
       "xUrl": null,
       "linkedinUrl": null,
       "securities": [],
-      "photoSource": null
+      "photoSource": null,
+      "filingCheck": {
+        "status": "pending",
+        "route": "EDINET 有価証券報告書",
+        "note": "Figures came from the manager's own monthly report. The EDINET filing-class check has not been attempted; if EDINET holds nothing for this fund, that absence is to be recorded on the record rather than replaced by the monthly report."
+      }
     },
     {
       "id": "heartland-advisors-value-fund-hrtvx",
@@ -4426,7 +4431,7 @@
       "returnBasis": "Net of the trust fee, distributions reinvested, before tax (the fund's own monthly report, 分配金再投資基準価額 basis); multi-year figures are cumulative 騰落率, not annualised",
       "returnSource": "https://www.am-one.co.jp/fund/pdf/118534/20261112/118534_mr.pdf",
       "lettersUrl": "https://www.am-one.co.jp/fund/pdf/118534/20261112/118534_mr.pdf",
-      "sourceQuality": "PRIMARY",
+      "sourceQuality": "PRIMARY - monthly report only, NOT a filing class; EDINET 有価証券報告書 check pending (main's call, 30 Dec 2026)",
       "website": "https://www.am-one.co.jp/",
       "positions": "ミスミグループ本社 (9962, 卸売業) 2.7%, ヒロセ電機 (6806, 電気機器) 2.1%, ＮＧＫ (5333, ガラス・土石製品) 2.0%, シンフォニア テクノロジー (6507, 電気機器) 2.0%, ニチアス (5393, ガラス・土石製品) 1.9%, ネクセラファーマ (4565, 医薬品) 1.9%, 横浜フィナンシャルグループ (7186, 銀行業) 1.7%, 楽天銀行 (5838, 銀行業) 1.7%, ＧＭＯフィナンシャルゲート (4051, 情報・通信業) 1.7%, 新明和工業 (7224, 輸送用機器) 1.7% - top ten of 80 holdings at 30 Oct 2026, percentages of net assets; not a complete or current portfolio",
       "portfolioStats": "Net assets JPY 17,311m (173.1億円) · NAV JPY 27,876 per 10,000 units (previous month end 30,378) · 80 holdings · 96.6% equities / 3.4% cash · trust fee 1.76%/yr incl. tax (1.6% ex-tax) · subscription fee up to 3.3% incl. tax (3.0% ex-tax) · inception NAV high 34,670 on 22 Jun 2026, low 9,429 on 28 Aug 2013 · distributions 1,000 yen per 10,000 units in Jul 2024, Jul 2025 and Jul 2026",
@@ -4441,7 +4446,12 @@
       "xUrl": null,
       "linkedinUrl": null,
       "securities": [],
-      "photoSource": null
+      "photoSource": null,
+      "filingCheck": {
+        "status": "pending",
+        "route": "EDINET 有価証券報告書",
+        "note": "Figures came from the manager's own monthly report. The EDINET filing-class check has not been attempted; if EDINET holds nothing for this fund, that absence is to be recorded on the record rather than replaced by the monthly report."
+      }
     }
   ]
 }
