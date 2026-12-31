@@ -2335,10 +2335,11 @@
     "returnsStatus": "sourced",
     "imageStatus": "pending",
     "promotedTo": {
-      "name": "SPARX Asset Management (スパークス・プレミアム・日本超小型株式ファンド, 愛称 価値発掘)",
-      "id": "sparx-asset-management-sparx-premium-japan-ultra-small-equity-fund",
-      "row": 145,
-      "on": "2026-12-31"
+      "name": "SPARX Asset Management (スパークス・プレミアム・日本超小型株式ファンド, SPARX Premium Japan Ultra-Small Cap Fund, 愛称 価値発掘)",
+      "id": "sparx-asset-management-premium-japan-ultra-small",
+      "row": 128,
+      "on": "2026-12-31",
+      "note": "Already covered by row 128 before this lead was worked: same fund, same monthly report prm_202611.pdf. A row 145 was added on 31 Dec 2026 in error and removed the same day; the lead points at 128 because that is the record that holds the fund."
     }
   },
   {
