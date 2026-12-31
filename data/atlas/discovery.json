@@ -2333,7 +2333,13 @@
       "source": "https://www.sparx.co.jp/mutual/prm.html"
     },
     "returnsStatus": "sourced",
-    "imageStatus": "pending"
+    "imageStatus": "pending",
+    "promotedTo": {
+      "name": "SPARX Asset Management (スパークス・プレミアム・日本超小型株式ファンド, 愛称 価値発掘)",
+      "id": "sparx-asset-management-sparx-premium-japan-ultra-small-equity-fund",
+      "row": 145,
+      "on": "2026-12-31"
+    }
   },
   {
     "id": "spheria-asset-management-australian-microcap-fund",
