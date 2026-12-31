@@ -4496,6 +4496,37 @@
       "linkedinUrl": null,
       "securities": [],
       "photoSource": null
+    },
+    {
+      "id": "conestoga-capital-advisors-micro-cap-growth",
+      "name": "Conestoga Capital Advisors (Micro Cap Growth)",
+      "strategy": "US micro-cap growth strategy run by Conestoga Capital Advisors, strategy inception 30 Nov 2018 and composite inception 31 Dec 2019, benchmarked to the Russell Microcap Growth Index. The firm describes a 25-40 stock portfolio of micro-capitalisation companies chosen for sustainable earnings growth, high returns on equity, low debt and capable management, aiming for returns favourable to the benchmark with lower risk. Total strategy assets USD 61.9m and 28 holdings at 30 Sep 2026.",
+      "latestReturn": "-0.83%",
+      "period": "Q3 2026 (quarter to 30 Sep 2026)",
+      "ytd": "12.50%",
+      "oneYear": "10.35% (1 year to 30 Sep 2026)",
+      "sinceInception": "10.58% annualised since the 31 Dec 2019 composite inception (to 30 Sep 2026)",
+      "benchmark": "Russell Microcap Growth Index (net, same periods): QTD -12.15%, YTD 8.50%, 1 year 10.83%, 3 years 23.06% annualised, 5 years 2.60% annualised, since the 31 Dec 2019 inception 8.61% annualised (to 30 Sep 2026)",
+      "benchmarkMix": null,
+      "returnBasis": "Net of fees, dividends reinvested; periods longer than one year annualised (the firm's own performance table)",
+      "returnSource": "https://conestogacapital.com/strategies/micro-cap-growth/",
+      "lettersUrl": "https://conestogacapital.com/strategies/micro-cap-growth/",
+      "sourceQuality": "PRIMARY - the manager's own strategy page with its net-of-fees performance table and strategy facts, both as of 30 Sep 2026",
+      "website": "https://conestogacapital.com/strategies/micro-cap-growth/",
+      "positions": null,
+      "portfolioStats": "Total strategy assets USD 61.9m · 28 holdings · weighted average market cap USD 2,151.8m vs USD 1,092.3m for the Russell Microcap Growth Index · revenue growth 3-year CAGR median 14.1% vs 5.9% · earnings growth 3-5 year estimate 8.5% vs 7.6% · gross margin LTM median 41.7% vs 39.3% · operating margin LTM median 6.6% vs 2.8% · ROE 5-year median 4.9% vs -6.1% · long-term debt/capital 20.2% vs 28.0% · insider ownership 12.2% vs 19.0% · NTM P/E 23.1x vs 15.2x · NTM PEG 2.72 vs 2.00 (all at 30 Sep 2026)",
+      "capScope": "Microcap",
+      "mandateClass": null,
+      "sourceRow": 146,
+      "person": null,
+      "photo": null,
+      "logoUrl": null,
+      "imageSource": "https://conestogacapital.com/strategies/micro-cap-growth/",
+      "imageStatus": "pending",
+      "xUrl": null,
+      "linkedinUrl": null,
+      "securities": null,
+      "photoSource": null
     }
   ]
 }
