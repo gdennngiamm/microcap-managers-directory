@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T20:20:00Z",
+  "updatedAt": "2026-12-31T14:35:00Z",
   "sourceTitle": "Microcap Fund Managers",
   "managers": [
     {
@@ -577,7 +577,7 @@
     {
       "id": "mjg-capital",
       "name": "MJG Capital",
-      "strategy": "Small and junior resource equities; copper ~34% of portfolio, precious metals <30%, 14% cash (mjgcapital.com July 2026 letter; Matt Geiger)",
+      "strategy": "Small and junior resource equities; copper ~34% of portfolio, precious metals x3C30%, 14% cash (mjgcapital.com July 2026 letter; Matt Geiger)",
       "latestReturn": "3.45%",
       "period": "H1 2026",
       "ytd": "3.45%",
@@ -930,7 +930,7 @@
     {
       "id": "ace-river-capital",
       "name": "Ace River Capital",
-      "strategy": "Highly concentrated (<5 positions) small/micro-cap asset-backed businesses with scarcity value; avoids software, finance, insurance (acerivercapital.com Mid-Year 2026 letter)",
+      "strategy": "Highly concentrated (x3C5 positions) small/micro-cap asset-backed businesses with scarcity value; avoids software, finance, insurance (acerivercapital.com Mid-Year 2026 letter)",
       "latestReturn": "6.25%",
       "period": "H1 2026",
       "ytd": "6.25%",
@@ -4526,6 +4526,37 @@
       "xUrl": null,
       "linkedinUrl": null,
       "securities": null,
+      "photoSource": null
+    },
+    {
+      "id": "rakuten-investment-management-rakuten-japan-equity-micro-cap-fund-small-giant",
+      "name": "Rakuten Investment Management (楽天・日本株マイクロキャップ・ファンド, Rakuten Japan Equity Micro Cap Fund, 愛称 スモールジャイアント)",
+      "strategy": "Japanese micro-cap equity, bottom-up. 楽天投信投資顧問 defines マイクロキャップ as a market capitalisation of 500億円 (JPY 50bn) or less at the point of purchase and runs roughly 50 names selected for management quality, business model and the scope to expand corporate value. At 30 Nov 2026 the fund held 55 stocks, 97.3% in equities and 2.7% in cash and short-term assets, split by size 18.8% マイクロキャップ / 64.7% 小型 / 13.8% 中型 / 0.0% 大型 and by market 75.4% プライム / 15.1% スタンダード / 6.7% グロース. Largest sectors were サービス業 14.7%, 情報・通信業 10.0%, その他製品 8.9%, 卸売業 8.6% and 機械 7.5%. Fees: 信託報酬 0.968% a year including tax (0.88% excluding), plus a 成功報酬 of 17.6% including tax (16% excluding) on the amount by which the 基準価額 exceeds the high-water mark; 購入時手数料 up to 3.3% (3% excluding) set by the distributor; 信託財産留保額 0.15% on redemption. Set up 12 Jun 2020, open-ended, 決算日 25 May.",
+      "latestReturn": "-6.3% (1 month to 30 Nov 2026)",
+      "period": "Month to 30 Nov 2026",
+      "ytd": null,
+      "oneYear": "-1.0%, year to 30 Nov 2026",
+      "sinceInception": "+95.7% since the 12 Jun 2020 inception, distributions reinvested",
+      "benchmark": "None stated. The monthly report publishes the fund's 騰落率 with no reference index or benchmark beside it.",
+      "benchmarkMix": null,
+      "returnBasis": "Net of 信託報酬 and the 成功報酬, before tax, per 10,000 units, 分配金再投資 basis. 3 months -14.3%, 6 months -11.2%, 3 years +32.7%. 基準価額 19,567円, down 1,316円 on the month, and 純資産総額 3.19億円 at 30 Nov 2026. No distribution has ever been paid (設定来分配金合計額 0円), so the 分配金再投資 basis and the NAV basis coincide. STRUCTURAL CROSS-CHECK: 10,000 x 1.957 = 19,570 against a published 基準価額 of 19,567円, a 3円 gap that is rounding in the published 設定来 騰落率. 設定来高値 23,287円 on 6 Oct 2026, 設定来安値 9,644円 on 15 Jun 2020.",
+      "returnSource": "https://www.rakuten-toushin.co.jp/fund/nav/rijmc/pdf/rijmc_M202611.pdf",
+      "lettersUrl": "https://www.rakuten-toushin.co.jp/fund/nav/rijmc/pdf/rijmc_M202611.pdf",
+      "sourceQuality": "PRIMARY - the manager's own 月次レポート for 作成基準日 2026年11月30日 (6pp, 935,204 B, sha256 397c4c4c8f2a). FILING CLASS NOT DONE: the EDINET 書類簡易検索 form returned no records for the fund name or for 楽天投信投資顧問, so the 有価証券報告書 has not been read and the reconciliation rests on the monthly report alone; carried to the next LEG B.",
+      "website": "https://www.rakuten-toushin.co.jp/fund/nav/rijmc/",
+      "positions": 55,
+      "portfolioStats": null,
+      "capScope": "Micro-cap",
+      "mandateClass": null,
+      "sourceRow": 147,
+      "person": null,
+      "photo": null,
+      "logoUrl": null,
+      "imageSource": null,
+      "imageStatus": "missing",
+      "xUrl": null,
+      "linkedinUrl": null,
+      "securities": [],
       "photoSource": null
     }
   ]
