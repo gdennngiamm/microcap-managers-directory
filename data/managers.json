@@ -577,7 +577,7 @@
     {
       "id": "mjg-capital",
       "name": "MJG Capital",
-      "strategy": "Small and junior resource equities; copper ~34% of portfolio, precious metals x3C30%, 14% cash (mjgcapital.com July 2026 letter; Matt Geiger)",
+      "strategy": "Small and junior resource equities; copper ~34% of portfolio, precious metals <30%, 14% cash (mjgcapital.com July 2026 letter; Matt Geiger)",
       "latestReturn": "3.45%",
       "period": "H1 2026",
       "ytd": "3.45%",
@@ -930,7 +930,7 @@
     {
       "id": "ace-river-capital",
       "name": "Ace River Capital",
-      "strategy": "Highly concentrated (x3C5 positions) small/micro-cap asset-backed businesses with scarcity value; avoids software, finance, insurance (acerivercapital.com Mid-Year 2026 letter)",
+      "strategy": "Highly concentrated (<5 positions) small/micro-cap asset-backed businesses with scarcity value; avoids software, finance, insurance (acerivercapital.com Mid-Year 2026 letter)",
       "latestReturn": "6.25%",
       "period": "H1 2026",
       "ytd": "6.25%",
