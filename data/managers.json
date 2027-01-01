@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T08:25:00Z",
+  "updatedAt": "2027-01-01T14:25:00Z",
   "sourceTitle": "Microcap Fund Managers",
   "managers": [
     {
@@ -4650,6 +4650,37 @@
       "linkedinUrl": null,
       "securities": [],
       "photoSource": null
+    },
+    {
+      "id": "mufg-j-open-small-cap-fund",
+      "name": "三菱UFJアセットマネジメント（Ｊオープン(小型株), MUFG J Open Small Cap Fund）",
+      "strategy": "Japanese small-cap equity, 追加型投信／国内／株式, set up 30 Jun 1994. The fund invests mainly in Japanese small-cap stocks; at 30 Nov 2026 it held 84 names and the 第32期 report shows a 98.1% stock ratio with no futures. The manager states that the fund sets no benchmark and publishes the Russell/Nomura Small Cap Index (配当込み) as a 参考指数 only. 信託報酬 年率1.342% (税抜 年率1.22%). Distributions once a year on 29 June, 1,100円 for 第32期 (2026/06/29) and 17,740円 cumulative since launch.",
+      "latestReturn": "-6.7% (1 month to 30 Nov 2026, 分配金再投資ベース, after 信託報酬)",
+      "period": "Month to 30 Nov 2026",
+      "ytd": null,
+      "oneYear": "11.0% (to 30 Nov 2026, 分配金再投資ベース)",
+      "sinceInception": "677.9% since 30 Jun 1994 (分配金再投資ベース)",
+      "benchmark": "None. The manager states the fund has no benchmark; the Russell/Nomura Small Cap Index (配当込み) is published as a 参考指数 only, at -3.4% / -7.4% / -3.3% / +12.7% / +67.7% / +519.8% over the same 1M / 3M / 6M / 1Y / 3Y / since-inception windows.",
+      "benchmarkMix": null,
+      "returnBasis": "分配金再投資ベース and after 信託報酬, from the manager's own 月次レポート for 30 Nov 2026: 1M -6.7%, 3M -12.6%, 6M -14.7%, 1Y +11.0%, 3Y +50.7%, 設定来 +677.9%, against the 参考指数 -3.4 / -7.4 / -3.3 / +12.7 / +67.7 / +519.8. 基準価額 27,396円 at 30 Nov 2026, down 1,961円 on the month, 純資産総額 63.28億円. STRUCTURAL CROSS-CHECK 1: the stated 1M return of -6.7% is the stated 1,961円 fall from the 29,357円 month-start 基準価額, 1,961 / 29,357 = -6.68%. STRUCTURAL CROSS-CHECK 2, against the 第32期 運用報告書 (決算日 2026/06/29, a different document class from the monthly report): 期首 21,771円, 期末 31,387円, 既払分配金 1,100円, stated 騰落率 49.2%; (31,387 + 1,100 - 21,771) / 21,771 = 49.22%. The same report shows 純資産 7,242百万円 at that date against 63.28億円 at 30 Nov 2026.",
+      "returnSource": "https://fs.bk.mufg.jp/webasp/pdf/monthly/1994063001_M_202611.pdf",
+      "lettersUrl": "https://apl.wealthadvisor.jp/webasp/pdf/report/1994063001_R_202606.pdf",
+      "sourceQuality": "PRIMARY - the manager's own 月次レポート for 作成基準日 2026年11月30日 (三菱UFJアセットマネジメント), reconciled against the fund's 第32期 運用報告書 (決算日 2026年6月29日), a different document class. Two structural cross-checks are set out in returnBasis and both reconcile: the monthly 基準価額 movement equals the stated 1M return, and the period 基準価額 plus distribution reproduces the stated 49.2% 騰落率 to two decimal places. The 運用報告書 was read from a distributor-hosted copy (ウエルスアドバイザー) of the fund's own report; the manager's site is am.mufg.jp.",
+      "website": "https://www.am.mufg.jp/fund/929901.html",
+      "positions": 84,
+      "capScope": "Small-cap",
+      "mandateClass": null,
+      "sourceRow": null,
+      "person": null,
+      "portfolioStats": null,
+      "securities": [],
+      "photo": null,
+      "photoSource": null,
+      "logoUrl": null,
+      "imageSource": null,
+      "imageStatus": "not checked this cycle",
+      "linkedinUrl": null,
+      "xUrl": null
     }
   ]
 }
